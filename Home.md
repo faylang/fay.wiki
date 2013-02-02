@@ -1,15 +1,14 @@
-[![Build Status](https://secure.travis-ci.org/faylang/fay.png?branch=master)](http://travis-ci.org/faylang/fay)
-
-## Documentation
+A proper subset of Haskell that compiles to JavaScript.
 
 * [[Installing and running]]
 * [[Foreign Function Interface]]
 * [[Contributing to Fay]]
 
+[![Build Status](https://secure.travis-ci.org/faylang/fay.png?branch=master)](http://travis-ci.org/faylang/fay)
+
 ## Introduction
 
-A proper subset of Haskell that compiles to JavaScript, Fay is a small
-programming language which has the following properties:
+Fay is a small programming language which has the following properties:
 
 * A proper syntactic and semantic subset of Haskell
 * Statically typed
