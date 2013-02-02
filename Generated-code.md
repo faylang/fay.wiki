@@ -25,18 +25,18 @@ very simple module like this:
 
 And we compile it with all the default options,
 
-    chris@midnight:~/Projects/me/fay$ dist/build/fay/fay demo.hs
+    $ dist/build/fay/fay demo.hs
 
 we get `Main` as the default module wrapper:
 
-    chris@midnight:~/Projects/me/fay$ head demo.js -n 1
+    $ head demo.js -n 1
     var Main = function(){
 
 If you want to disable the module wrapper all together, and output
 code “naked”, you can use the `--naked` flag:
 
-    chris@midnight:~/Projects/me/fay$ dist/build/fay/fay demo.hs --naked
-    chris@midnight:~/Projects/me/fay$ head demo.js -n 3
+    $ dist/build/fay/fay demo.hs --naked
+    $ head demo.js -n 3
     /*******************************************************************************
      * Thunks.
      */
@@ -57,12 +57,12 @@ speed reasons. It consists mainly of:
 You generally need all of this output, but simple primitive FFI
 conversions are specialised as specific functions, e.g.
 
-    chris@midnight:~/Projects/me/fay$ grep '_int' demo.js | head -n 1
+    $ grep '_int' demo.js | head -n 1
     function Fay$$jsToFay_int(x){return x;}
 
 So the more generic data type converter,
 
-    chris@midnight:~/Projects/me/fay$ grep 'fayToJs(' demo.js | head -n 1
+    $ grep 'fayToJs(' demo.js | head -n 1
     function Fay$$fayToJs(type,fayObj){
 
 Could technically be ommitted. We'll see why this is useful to know
@@ -74,8 +74,8 @@ This section consists of a list of declarations for all the modules
 being compiled into one big list. By default, output will be all on
 one line, but you can use the `-p` flag to make it prettier to read.
 
-    chris@midnight:~/Projects/me/fay$ dist/build/fay/fay demo.hs --library --no-builtins -p
-    chris@midnight:~/Projects/me/fay$ grep 'var Main$main' demo.js -A2
+    $ dist/build/fay/fay demo.hs --library --no-builtins -p
+    $ grep 'var Main$main' demo.js -A2
     var Main$main = new Fay$$$(function(){
       return Fay$$_(Prelude$putStrLn)(Fay$$list("Hello, World!"));
     });
@@ -87,8 +87,8 @@ All modules symbols are named as `ModuleName$theName` for namespacing.
 Exports are things put in the module object, and they are controlled
 by your main module's export list, so:
 
-    chris@midnight:~/Projects/me/fay$ dist/build/fay/fay demo.hs --library --no-builtins
-    chris@midnight:~/Projects/me/fay$ grep '^// Exports' demo.js -A 1
+    $ dist/build/fay/fay demo.hs --library --no-builtins
+    $ grep '^// Exports' demo.js -A 1
     // Exports
     this.Main$main = Main$main;
 
@@ -101,16 +101,16 @@ So if you have a module like this:
 
 Then you get `main` and `foo` exported:
 
-    chris@midnight:~/Projects/me/fay$ dist/build/fay/fay exports.hs --library --no-builtins
-    chris@midnight:~/Projects/me/fay$ grep '^// Exports' exports.js -A 2
+    $ dist/build/fay/fay exports.hs --library --no-builtins
+    $ grep '^// Exports' exports.js -A 2
     // Exports
     this.Exports$foo = Exports$foo;
     this.Exports$main = Exports$main;
 
 But if you just put `(main)` in the exports list, you'll get just main:
 
-    chris@midnight:~/Projects/me/fay$ dist/build/fay/fay exports.hs --library --no-builtins
-    chris@midnight:~/Projects/me/fay$ grep '^// Exports' exports.js -A 2
+    $ dist/build/fay/fay exports.hs --library --no-builtins
+    $ grep '^// Exports' exports.js -A 2
     // Exports
     this.Exports$main = Exports$main;
 
@@ -127,8 +127,8 @@ Fay will export built-ins for use outside of Fay, such as:
 
 So in here,
 
-    chris@midnight:~/Projects/me/fay$ dist/build/fay/fay demo.hs --library
-    chris@midnight:~/Projects/me/fay$ tail demo.js
+    $ dist/build/fay/fay demo.hs --library
+    $ tail demo.js
     // Exports
     this.Main$main = Main$main;
 
@@ -145,7 +145,7 @@ we see some `this.x = …` exports.
 To stop the inessential ones from being exported, you can use the
 `--no-builtins` flag:
 
-    chris@midnight:~/Projects/me/fay$ dist/build/fay/fay demo.hs --library --no-builtins
+    $ dist/build/fay/fay demo.hs --library --no-builtins
 
 (Doesn't have to be combined with `--library`, that's just for output
 clarity in this demo.)
@@ -153,7 +153,7 @@ clarity in this demo.)
 Leaving only the thunk forcer, which you will need to actually run
 your Fay code, so this can't be omitted:
 
-    chris@midnight:~/Projects/me/fay$ tail demo.js -n 3
+    $ tail demo.js -n 3
     // Built-ins
     this._ = Fay$$_;
     };
@@ -163,15 +163,15 @@ your Fay code, so this can't be omitted:
 By default we are compiling programs, so at the end of
 the file, we instantiate an instance of that module and run it:
 
-    chris@midnight:~/Projects/me/fay$ tail demo.js -n 3
+    $ tail demo.js -n 3
     var main = new Main();
     main._(main.Main$main);
 
 As in GHC. If you want to disable this instantiation, you can use the
 `--library` flag:
 
-    chris@midnight:~/Projects/me/fay$ dist/build/fay/fay demo.hs --library
-    chris@midnight:~/Projects/me/fay$ tail demo.js -n 3
+    $ dist/build/fay/fay demo.hs --library
+    $ tail demo.js -n 3
     this.$jsToFay    = Fay$$jsToFay;
 
     };
