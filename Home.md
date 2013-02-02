@@ -20,3 +20,45 @@ programming language which has the following properties:
 * Outputs minifier-aware code for small compressed size
 * Has a trivial foreign function interface to JavaScript
 * Supports cabal installation of Fay packages.
+
+## Fay in the Wild
+* Yesod Blog: [Yesod, AngularJS and Fay](http://www.yesodweb.com/blog/2012/10/yesod-fay-js)
+* Happstack Blog: [Happstack, Fay, & Acid-State: Shared Datatypes are Awesome](http://www.happstack.com/c/view-page-slug/15/happstack-fay-acid-state-shared-datatypes-are-awesome)
+* [Fun with Fay - A Ring Oscillator](http://www.skybluetrades.net/blog/posts/2012/11/13/fay-ring-oscillator/index.html)
+* [CodeWorld and the Future](http://cdsmith.wordpress.com/2012/11/18/codeworld-and-the-future/)
+* [A Fay IDE written in Fay](http://ide.fay-lang.org/)
+* happstack-fay: [hackage](http://hackage.haskell.org/package/happstack-fay)
+* snaplet-fay: [github](https://github.com/faylang/snaplet-fay), [hackage](http://hackage.haskell.org/package/snaplet-fay)
+* yesod-fay: [github](https://github.com/snoyberg/yesod-fay), [hackage](http://hackage.haskell.org/package/yesod-fay)
+* fay-jquery: [hackage](https://github.com/faylang/fay-jquery)
+
+## The JavaScript Problem
+
+The JavaScript problem is two-fold and can be described thus:
+
+* JavaScript sucks: The depths to which JavaScript sucks is well-documented and well-understood. Its main faults are: its lack of module system, weak-typing, verbose function syntax, late binding, which has led to the creation of various static analysis tools to alleviate this language flaw, but with limited success (there is even a static type checker), finicky equality/automatic conversion, this behaviour, and lack of static types.
+* We need JavaScript: Using it for what it is good for, i.e. providing a platform for browser development, but not using the language per se, is therefore desirable, and many are working to achieve this, in varying forms. There are various ways to do it, but we ought to opt for compiling an existing language, Haskell, to JavaScript, because we do not have time to learn or teach other people a new language, garner a new library set and a new type checker and all that Haskell implementations provide.
+
+[More here](http://www.haskell.org/haskellwiki/The_JavaScript_Problem)
+
+## Comparisons to other methods
+### CoffeeScript and LiveScript
+
+CoffeeScript is a syntactic layer above JavaScript that does not change semantics. It adds some additional syntactic constructs, but makes no fundamental changes, you are still essentially working in JavaScript, but with more convenient syntactic features.
+
+Fay on the other hand is a different language to JavaScript entirely, with a different semantics. It is lazy, it has partial application and currying, pattern matching for all data types, all expressions are pure and only statements in the Fay monad can be impure.
+
+LiveScript is also a similar approach in the wave of compile-to-JS projects that have developed in recent years. LiveScript's translation is also quite readable and predictable, this is also the only thing in common with Fay.
+
+### Roy and Elm
+
+Roy is an approach to bring functional programming to JavaScript, it has lots of interesting features but it has different syntax and type-system semantics to Haskell.
+
+Elm, equally, is an approach to bringing functional programming to the web, and is less generic than Roy, as it specifically focuses on web programming. It, too, borrows from Haskell and looks a bit like it, but is (consciously) different in syntax and semantics.
+
+Both of these languages are very interesting and promising approaches. What Fay offers is to keep the existing compiler, GHC, for its battle-tested type checking and code analysis, and to use existing parsers for Haskell to support a subset of its syntax. This way, one does not have to replace the tooling infrastructure and workflow that one is used to. With the exception of actions in the Fay monad, pure functions can be type checked and run within GHCi.
+
+Additionally, because all Fay code is Haskell code, certain modules can be shared between the ‘native’ Haskell and ‘web’ Haskell, most interestingly the types module of your project. This enables two things:
+
+The enforced (by GHC) coherence of client-side and server-side data types.
+The transparent serializing and deserializing of data types between these two entities (i.e. over AJAX).
