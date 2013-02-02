@@ -25,7 +25,7 @@ very simple module like this:
 
 And we compile it with all the default options,
 
-    $ dist/build/fay/fay demo.hs
+    $ fay demo.hs
 
 we get `Main` as the default module wrapper:
 
@@ -35,7 +35,7 @@ we get `Main` as the default module wrapper:
 If you want to disable the module wrapper all together, and output
 code “naked”, you can use the `--naked` flag:
 
-    $ dist/build/fay/fay demo.hs --naked
+    $ fay demo.hs --naked
     $ head demo.js -n 3
     /*******************************************************************************
      * Thunks.
@@ -74,7 +74,7 @@ This section consists of a list of declarations for all the modules
 being compiled into one big list. By default, output will be all on
 one line, but you can use the `-p` flag to make it prettier to read.
 
-    $ dist/build/fay/fay demo.hs --library --no-builtins -p
+    $ fay demo.hs --library --no-builtins -p
     $ grep 'var Main$main' demo.js -A2
     var Main$main = new Fay$$$(function(){
       return Fay$$_(Prelude$putStrLn)(Fay$$list("Hello, World!"));
@@ -87,7 +87,7 @@ All modules symbols are named as `ModuleName$theName` for namespacing.
 Exports are things put in the module object, and they are controlled
 by your main module's export list, so:
 
-    $ dist/build/fay/fay demo.hs --library --no-builtins
+    $ fay demo.hs --library --no-builtins
     $ grep '^// Exports' demo.js -A 1
     // Exports
     this.Main$main = Main$main;
@@ -101,7 +101,7 @@ So if you have a module like this:
 
 Then you get `main` and `foo` exported:
 
-    $ dist/build/fay/fay exports.hs --library --no-builtins
+    $ fay exports.hs --library --no-builtins
     $ grep '^// Exports' exports.js -A 2
     // Exports
     this.Exports$foo = Exports$foo;
@@ -109,7 +109,7 @@ Then you get `main` and `foo` exported:
 
 But if you just put `(main)` in the exports list, you'll get just main:
 
-    $ dist/build/fay/fay exports.hs --library --no-builtins
+    $ fay exports.hs --library --no-builtins
     $ grep '^// Exports' exports.js -A 2
     // Exports
     this.Exports$main = Exports$main;
@@ -127,7 +127,7 @@ Fay will export built-ins for use outside of Fay, such as:
 
 So in here,
 
-    $ dist/build/fay/fay demo.hs --library
+    $ fay demo.hs --library
     $ tail demo.js
     // Exports
     this.Main$main = Main$main;
@@ -145,7 +145,7 @@ we see some `this.x = …` exports.
 To stop the inessential ones from being exported, you can use the
 `--no-builtins` flag:
 
-    $ dist/build/fay/fay demo.hs --library --no-builtins
+    $ fay demo.hs --library --no-builtins
 
 (Doesn't have to be combined with `--library`, that's just for output
 clarity in this demo.)
@@ -170,7 +170,7 @@ the file, we instantiate an instance of that module and run it:
 As in GHC. If you want to disable this instantiation, you can use the
 `--library` flag:
 
-    $ dist/build/fay/fay demo.hs --library
+    $ fay demo.hs --library
     $ tail demo.js -n 3
     this.$jsToFay    = Fay$$jsToFay;
 
