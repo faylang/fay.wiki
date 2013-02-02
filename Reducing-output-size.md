@@ -202,7 +202,7 @@ Closure to inline even further:
     $ cat demo.js.closure | gzip > demo.js.closure.gz
     $ ls demo.js* -alh
     -rw-rw-r-- 1 chris chris  85K Feb  2 14:20 demo.js
-    -rw-rw-r-- 1 chris chris  798 Feb  2 14:20 demo.js.closure
+    -rw-rw-r-- 1 chris chris  807 Feb  2 14:24 demo.js.closure
     -rw-rw-r-- 1 chris chris  374 Feb  2 14:20 demo.js.closure.gz
     -rw-rw-r-- 1 chris chris  373 Feb  2 14:20 demo.js.closure.gz.9
 
@@ -210,6 +210,30 @@ Of course, we're really down to super micro optimization at this
 point. But if you want to embed a little JS script somewhere or that
 you want people to be able to copy/paste, these kind of things can
 count.
+
+# Bring locals to the top-level
+
+Bringing local definitions to the top-level can help Closure to inline
+away code.
+
+    module Main (main) where
+    import FFI
+    import Prelude
+    main = putStrLn (showInt (fib 10))
+    fib :: Int -> Int
+    fib 0 = 0
+    fib 1 = 1
+    fib n = fib (n - 1) + fib (n - 2)
+    showInt :: Int -> String
+    showInt = ffi "%1+''"
+
+Yielding:
+
+    -rw-rw-r-- 1 chris chris  798 Feb  2 14:20 demo.js.closure
+
+Again, this can be considered a micro-optimization.
+
+# Final output:
 
 The final output of our demo is:
 
