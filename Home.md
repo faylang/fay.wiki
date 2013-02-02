@@ -22,7 +22,7 @@ Fay is a small programming language which has the following properties:
 
 ## Fay in the Wild
 * Yesod Blog: [Yesod, AngularJS and Fay](http://www.yesodweb.com/blog/2012/10/yesod-fay-js)
-* Happstack Blog: [Happstack, Fay, & Acid-State: Shared Datatypes are Awesome](http://www.happstack.com/c/view-page-slug/15/happstack-fay-acid-state-shared-datatypes-are-awesome)
+* Happstack Blog: [Happstack, Fay, & Acid-State: Shared Datatypes are Awesome](http://www.happstack.com/clck/view-page-slug/15/happstack-fay-acid-state-shared-datatypes-are-awesome)
 * [Fun with Fay - A Ring Oscillator](http://www.skybluetrades.net/blog/posts/2012/11/13/fay-ring-oscillator/index.html)
 * [CodeWorld and the Future](http://cdsmith.wordpress.com/2012/11/18/codeworld-and-the-future/)
 * [A Fay IDE written in Fay](http://ide.fay-lang.org/)
