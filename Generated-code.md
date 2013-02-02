@@ -54,6 +54,10 @@ speed reasons. It consists mainly of:
 * Prim-ops, so (*), (//), list producing operations, etc.
 * FFI conversion functions.
 
+You can read it in the file
+[js/runtime.js](https://github.com/faylang/fay/blob/master/js/runtime.js)
+in the fay repo.
+
 You generally need all of this output, but simple primitive FFI
 conversions are specialised as specific functions, e.g.
 
