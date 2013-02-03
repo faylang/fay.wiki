@@ -8,6 +8,11 @@ A proper subset of Haskell that compiles to JavaScript.
 
 [![Build Status](https://secure.travis-ci.org/faylang/fay.png?branch=master)](http://travis-ci.org/faylang/fay)
 
+## Contact and contributions
+
+* File an issue on github or join us on #fay @ irc.freenode.net for discussion
+* See [the list of simple issues](https://github.com/faylang/fay/issues?labels=simple&page=1&state=open), should be good introductory projects to get familiar with the compiler. 
+
 ## Introduction
 
 Fay is a small programming language which has the following properties:
