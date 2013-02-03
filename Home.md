@@ -3,6 +3,8 @@ A proper subset of Haskell that compiles to JavaScript.
 * [[Installing and running]]
 * [[Foreign Function Interface]]
 * [[Contributing to Fay]]
+* [[Generated code]]
+* [[Reducing output size]]
 
 [![Build Status](https://secure.travis-ci.org/faylang/fay.png?branch=master)](http://travis-ci.org/faylang/fay)
 
