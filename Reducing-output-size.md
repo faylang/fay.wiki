@@ -12,7 +12,7 @@ The file:
       fib 1 = 1
       fib n = fib (n - 1) + fib (n - 2)
 
-The file is very simple, and optimization it in reality probably
+The file is very simple, and optimizing it in reality probably
 wouldn't be worth our time, but you can apply the same techniques in
 this article to much larger code with very good results.
 
