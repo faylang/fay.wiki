@@ -28,6 +28,7 @@ Fay is a small programming language which has the following properties:
 * Supports cabal installation of Fay packages.
 
 ## Fay in the Wild
+* Cinder: A nice [SVG/DOM manipulation library](http://crooney.github.io/cinder/index.html)
 * Yesod Blog: [Yesod, AngularJS and Fay](http://www.yesodweb.com/blog/2012/10/yesod-fay-js)
 * Happstack Blog: [Happstack, Fay, & Acid-State: Shared Datatypes are Awesome](http://www.happstack.com/clck/view-page-slug/15/happstack-fay-acid-state-shared-datatypes-are-awesome)
 * [Fun with Fay - A Ring Oscillator](http://www.skybluetrades.net/blog/posts/2012/11/13/fay-ring-oscillator/index.html)
