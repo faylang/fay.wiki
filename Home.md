@@ -5,6 +5,7 @@ A proper subset of Haskell that compiles to JavaScript.
 * [[Contributing to Fay]]
 * [[Generated code]]
 * [[Reducing output size]]
+* [[Why Fay does not support type-classes]]
 
 [![Build Status](https://secure.travis-ci.org/faylang/fay.png?branch=master)](http://travis-ci.org/faylang/fay)
 
