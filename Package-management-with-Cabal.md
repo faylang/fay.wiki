@@ -19,3 +19,4 @@ fay --include ~/repos/fay-jquery/src
 
 You do not need to include `fay-base`, it is done implicitly. If you need to specify a custom path to it you can use the `--base-path` flag (available on github master, but not on Hackage yet.)
 
+Related discussion: [#114](https://github.com/faylang/fay/issues/114)
