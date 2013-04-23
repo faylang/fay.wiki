@@ -27,4 +27,4 @@ The GHC API is one option, the downsides are that it's undocumented and subject 
 
 The other option is the haskell-suite which will hopefully be a more stable library than the GHC API, but it has not yet been released and at the moment requires GHC 7.6 and Cabal 1.17 so it's not practical to use it before it's on hackage and there is a new haskell platform release.
 
-See #269 for more information.
+See [#269](https://github.com/faylang/fay/issues/269) for more information.
