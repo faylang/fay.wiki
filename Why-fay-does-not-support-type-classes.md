@@ -1,0 +1,1 @@
+Moved to [Why fay does not currently support type classes](https://github.com/faylang/fay/wiki/Why-fay-does-not-currently-support-type-classes).
