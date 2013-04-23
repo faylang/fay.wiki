@@ -1,4 +1,4 @@
-When recompiling fay you need to recompile fay-base as well. It might best to do
+When recompiling fay you need to recompile fay-base as well. It might be best to do
 
     fay$ git clone git://github.com/faylang/fay-base.git
     fay$ cabal install . fay-base/
