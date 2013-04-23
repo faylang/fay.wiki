@@ -13,7 +13,7 @@ A proper subset of Haskell that compiles to JavaScript.
 ## Contact and contributions
 
 * File an issue on github or join us on #fay @ irc.freenode.net for discussion
-* See [the list of simple issues](https://github.com/faylang/fay/issues?labels=simple&page=1&state=open), should be good introductory projects to get familiar with the compiler. 
+* We also have a twitter account, [@FayHaskell](http://www.twitter.com/FayHaskell)
 
 ## Introduction
 
