@@ -74,3 +74,7 @@ There are two utility types for interfacing with JS APIs:
 * `Nullable a`: `Null` will be serialized to `null`.
 * `Defined a`: `Undefined` will be serialized to `undefined`, and will be ommitted
    from serialized objects e.g. `Foo Undefined` → `{"instance":"Foo"}`.
+
+### Fay<->Server communication
+
+Please see [this comment](https://github.com/faylang/fay/issues/268#issuecomment-16033860).
