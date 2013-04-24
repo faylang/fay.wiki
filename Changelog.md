@@ -1,6 +1,6 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
-## 0.14.5.0 (Upcoming)
+## 0.14.5.0 (2013-04-24)
 * Support for newtypes (with no runtime cost!)
 * --base-path flag to specify custom locations for fay-base
 * Fix a bug where imports shadowing local bindings would prevent the local binding from being exported
