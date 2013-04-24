@@ -14,7 +14,8 @@ A proper subset of Haskell that compiles to JavaScript.
 ## Contact and contributions
 
 * File an issue on github or join us on #fay @ irc.freenode.net for discussion
-* We also have a twitter account, [@FayHaskell](http://www.twitter.com/FayHaskell)
+* Our twitter account, [@FayHaskell](http://www.twitter.com/FayHaskell)
+* We also check the [fay tag on StackOverflow](http://stackoverflow.com/questions/tagged/fay)
 
 ## Introduction
 
