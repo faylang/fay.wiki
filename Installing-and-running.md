@@ -7,15 +7,11 @@ Or download and unpack:
     $ cabal unpack fay
     $ cd fay
     $ cabal unpack fay-base
-    $ cabal install . fay-base/
+    $ cabal install . fay-base-*/
 
 To run tests from within this directory (you need nodejs installed):
 
     $ fay-tests
-
-To generate documentation (from within this directory):
-
-    $ fay-docs
 
 Try it out (make sure you have fay-base package installed, or you'll
 get an error about missing fay-base):
