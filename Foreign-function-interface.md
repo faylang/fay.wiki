@@ -13,8 +13,9 @@ A FFI function often has side effects, use the `Fay` monad to represent this:
     unixTime :: Fay Int
     unixTime = ffi "new Date().getTime()"
 
-You can only use point free style in FFI functions, `foo x = ffi "..." x` is **not allowed**.
+You can only use point free style in FFI functions, `foo x = ffi "..." x` is **not allowed**. [#253](https://github.com/faylang/fay/issues/253)
 
+FFI functions must also reside on the module level, you can not use them inside other expressions. This is doable but needs to be implemented.
 
 Usually you want to access some JavaScript global it's a good idea to
 always use global access so that a local fay binding won't interfere:
