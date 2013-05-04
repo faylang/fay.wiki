@@ -18,7 +18,7 @@ get an error about missing fay-base):
 
     $ fay examples/console.hs
     $ node examples/console.js
-    Hello, World!
+    55
 
 Cabal-dev also works:
 
@@ -36,7 +36,7 @@ Then run the normal stuff:
 
     $ cabal-dev/bin/fay --no-ghc examples/console.hs
     $ node examples/console.js
-    Hello, World!
+    55
 
 If you only installed with cabal-dev then you will probably get a 'no
 package fay' error from GHC, so you can tell it where to get the
