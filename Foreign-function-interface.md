@@ -79,3 +79,7 @@ There are two utility types for interfacing with JS APIs:
 ### Fay<->Server communication
 
 Please see [this comment](https://github.com/faylang/fay/issues/268#issuecomment-16033860).
+
+### Foreign
+
+In older versions of Fay there was a `Foreign` type class. This didn't actually do anything in itself, it was just used to add a tiny bit of manually enforced type safety. In new code you can just remove `Foreign` declarations, it won't impact serialization behavior.
