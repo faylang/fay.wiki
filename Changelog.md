@@ -7,6 +7,7 @@ See full history at: <https://github.com/faylang/fay/commits>
  * --base-path flag to use a custom base (mainly for fay-prim)
  * Support existential quantification
  * Verify that GADTs using non-record syntax works
+
 Bugfixes:
  * Fix a bug when an imported module contains types
  * Fix a bug with EModuleContents exports
