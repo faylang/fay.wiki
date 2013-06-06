@@ -1,8 +1,8 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
 ## 0.15.0.0 (Upcoming)
- * Expression level FFI calls, (ffi "alert('hello!')" :: Fay ())
- * Support pattern matches in let.
+ * Expression level FFI calls, `ffi "alert('hello!')" :: Fay ()`
+ * Support let pattern matches
  * Smaller output for serialization code
  * --base-path flag to use a custom base (mainly for fay-prim)
  * Support existential quantification
