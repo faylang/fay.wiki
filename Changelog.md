@@ -1,6 +1,6 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
-## 0.15.0.0 (Upcoming)
+## 0.15.0.0 (2013-06-08)
  * Expression level FFI calls, `ffi "alert('hello!')" :: Fay ()`
  * Support let pattern matches
  * Smaller output for serialization code
