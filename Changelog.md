@@ -5,19 +5,25 @@ See full history at: <https://github.com/faylang/fay/commits>
  * Support let pattern matches
  * Smaller output for serialization code
  * --base-path flag to use a custom base (mainly for fay-prim)
- * Support existential quantification
+ * Allow ExistentialQuantification, FlexibleContexts, FlexibleInstances, KindSignatures
  * Verify that GADTs using non-record syntax works
+ * JS->Fay function serialization
+ * Serialization support for `()`, tuples and `Char`
+ * Add more reserved words for Google Closure
 
 Bugfixes:
  * Fix a bug when an imported module contains types
  * Fix a bug with EModuleContents exports
  * Fix where clause inside pattern guards in function definitions
+ * Fix type variables in serialization for multiple constructors
+ * Fix EThingAllExports for types with constructors with a different name
 
 
 ## 0.14.5.0 (2013-04-24)
 * Support for newtypes (with no runtime cost!)
 * --base-path flag to specify custom locations for fay-base
 * Fix a bug where imports shadowing local bindings would prevent the local binding from being exported
+
 
 ## 0.14.4.0 (2013-04-21)
 * Fix record updates on IE <= 8
