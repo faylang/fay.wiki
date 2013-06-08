@@ -16,7 +16,8 @@ Bugfixes:
  * Fix a bug with EModuleContents exports
  * Fix where clause inside pattern guards in function definitions
  * Fix type variables in serialization for multiple constructors
- * Fix EThingAllExports for types with constructors with a different name
+ * Fix EThingAll exports for types with constructors with a different name
+ * Don't export types in EThingAll and EThingWith
 
 
 ## 0.14.5.0 (2013-04-24)
