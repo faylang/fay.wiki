@@ -8,7 +8,7 @@ When you write:
       read "42" = 42
     foo = read "42" * 2
 
-The naive/proper translation is to something like:
+The naive/proper translation is something like:
 
     data Read a = Read
       { read :: String -> a }
