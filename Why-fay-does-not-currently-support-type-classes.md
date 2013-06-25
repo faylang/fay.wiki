@@ -25,7 +25,7 @@ However, some type-classes don't need a dictionary because they have no methods,
 
 The GHC API is one option, the downsides are that it's undocumented and subject to drastic changes (which probably won't be documented well either). Maintenance might take a lot of time and to support several versions of GHC we need CPP.
 
-The other option is the haskell-suite which will hopefully be a more stable library than the GHC API, but it has not yet been released and at the moment requires GHC 7.6 and Cabal 1.17 so it's not practical to use it before it's on hackage and there is a new haskell platform release.
+The other option is the haskell-suite which will hopefully be more stable than the GHC API, but it has not yet been released and at requires Cabal 1.17 so it's not practical to use it before it's on hackage and there is a new haskell platform release.
 
 See [#269](https://github.com/faylang/fay/issues/269) for more information.
 
