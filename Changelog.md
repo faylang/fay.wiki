@@ -4,7 +4,7 @@ See full history at: <https://github.com/faylang/fay/commits>
  * New module generation, modules generate code separately in the format `My.Module.foo` instead of `My$Module$foo`
  * Removed `--naked`, `--dispatcher`, and `--no-dispatcher`. They are probably not needed anymore.
  * Removed `Fay$$fayToJsUserDefined` and `Fay$$jsToFayUserDefined`, instead call `Fay$$fayToJs` and `Fay$$jsToFay` respectively
- * Escape semi reserved words from `Object` when printing (`constructor` -> `$constructor). This only matters if you call Fay from JS
+ * Escape semi reserved words from `Object` when printing (`constructor` -> `$constructor`). This only matters if you call Fay from JS
  * `Automatic` now handles lists and tuples (#251)
 
 Minor:
