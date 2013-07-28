@@ -1,5 +1,24 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
+## 0.16.0.0 (Upcoming)
+ * New module generation, modules generate code separately in the format `My.Module.foo` instead of `My$Module$foo`
+ * Removed `--naked`, `--dispatcher`, and `--no-dispatcher`. They are probably not needed anymore.
+ * Removed `Fay$$fayToJsUserDefined` and `Fay$$jsToFayUserDefined`, instead call `Fay$$fayToJs` and `Fay$$jsToFay` respectively
+ * Escape semi reserved words from `Object` when printing (`constructor` -> `$constructor). This only matters if you call Fay from JS
+ * `Automatic` now handles lists and tuples (#251)
+
+Minor:
+ * Print location of parse errors
+ * More Data.Ratio functions (fay-base)
+ * Compile with -XNoImplicitPrelude
+ * Support for testing nested modules (module A, module A.B)
+ * Bump `language-ecmascript to >= 0.15` (new API)
+ * Rename and remove some CompileErrors
+ * All tests are now included in dist
+
+Bug fixes:
+ * Force cars in string serialization (#306)
+
 ## 0.15.0.0 (2013-06-08)
  * Expression level FFI calls, `ffi "alert('hello!')" :: Fay ()`
  * Support let pattern matches
