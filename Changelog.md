@@ -1,6 +1,6 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
-## 0.16.0.0 (Upcoming)
+## 0.16.0.0 (2013-08-05)
  * New module generation, modules generate code separately in the format `My.Module.foo` instead of `My$Module$foo`
  * Transcoding information is also produced separately for each module
  * Removed `--naked`, `--dispatcher`, and `--no-dispatcher`. They are probably not needed anymore
