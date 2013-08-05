@@ -7,6 +7,7 @@ See full history at: <https://github.com/faylang/fay/commits>
  * Removed `Fay$$fayToJsUserDefined` and `Fay$$jsToFayUserDefined`, instead call `Fay$$fayToJs` and `Fay$$jsToFay` respectively
  * Escape semi reserved words from `Object` when printing (`constructor` -> `$constructor`). This only matters if you call Fay from JS
  * `Automatic` now handles lists and tuples (#251)
+ * `Language.Fay.FFI` renamed to `Fay.FFI` (as before, Fay code can import `FFI` from `fay-base`)
 
 Minor:
  * Print location of parse errors
