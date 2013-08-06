@@ -11,7 +11,7 @@ See full history at: <https://github.com/faylang/fay/commits>
 
 Minor:
  * Print location of parse errors
- * More Data.Ratio functions (fay-base)
+ * More Ratio functions, and moved these into Data.Ratio (fay-base)
  * Compile with -XNoImplicitPrelude
  * Support for testing nested modules (module A, module A.B)
  * Bump `language-ecmascript to >= 0.15` (new API)
