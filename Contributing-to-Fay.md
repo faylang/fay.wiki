@@ -53,7 +53,7 @@ Most of the tests are done at the top level, add a `MyTest.hs` and `MyTest.res` 
 All test files should be added as `extra-source-files` in `fay.cabal` so they are included when we sdist for release.
 
 # Tips
-* `cabal-dev ghci` is much faster than recompiling with cabal
+* `:r` in ghci is much faster than recompiling with cabal
 * You can run the test for `tests/MyTest.hs` with `fay-tests -t MyTest`
 * `fay --pretty --html-wrapper --include tests tests/Test.hs && node tests/Test.js` is another way of running one test, useful if you want to inspect the output or use a web browser debugger.
 * If you added debug logging during compilation it's nice to use [fay-prim](https://github.com/faylang/fay-prim) to get cleaner output. Compile with `--base-path fay-prim/`.
