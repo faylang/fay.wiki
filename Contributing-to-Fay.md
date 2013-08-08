@@ -48,9 +48,13 @@ Delete your topic branch:
 I'm all done!
 
 # Tests
-There are two different kinds of tests, the Api/CommandLine tests are custom, feel free to test whatever you want here.
+There are two different kinds of tests.
+
 Most of the tests are done at the top level, add a `MyTest.hs` and `MyTest.res` file in `tests/`. You don't need to modify or recompile fay-tests in order to run these. The `hs` file is compiled, the resulting javascript is run with nodejs and the `res` file contains the expected output from nodejs.
 All test files should be added as `extra-source-files` in `fay.cabal` so they are included when we sdist for release.
+
+The Api/CommandLine tests are meant to be regular Haskell tests, feel free to test whatever you want here!
+
 
 # Tips
 * `:r` in ghci is much faster than recompiling with cabal
