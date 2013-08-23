@@ -1,5 +1,18 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
+#### 0.16.0.3 (2013-08-23)
+
+* Support for tuple constructors (`(,,) 1,2,3`)
+
+Minor:
+* Bump pretty-show to >= 1.6
+* Remove the -fdevel flag (when compiling fay itself)
+
+#### 0.16.0.2 (2013-08-21)
+
+Minor:
+* Bump haskell-src-exts to >= 1.14
+
 #### 0.16.0.1 (2013-08-08)
 
 Bugfixes:
