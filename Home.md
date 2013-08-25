@@ -42,7 +42,7 @@ Fay is a small programming language which has the following properties:
 * happstack-fay: [hackage](http://hackage.haskell.org/package/happstack-fay)
 * snaplet-fay: [github](https://github.com/faylang/snaplet-fay), [hackage](http://hackage.haskell.org/package/snaplet-fay)
 * yesod-fay: [github](https://github.com/snoyberg/yesod-fay), [hackage](http://hackage.haskell.org/package/yesod-fay)
-* fay-jquery: [hackage](https://github.com/faylang/fay-jquery)
+* fay-jquery: [github](http://github.com/faylang/fay-jquery), [hackage](https://github.com/faylang/fay-jquery)
 
 ## The JavaScript Problem
 
