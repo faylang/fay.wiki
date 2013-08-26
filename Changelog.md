@@ -4,11 +4,14 @@ See full history at: <https://github.com/faylang/fay/commits>
 
 * With the `RebindableSyntax` and `OverloadedStrings` extensions Fay will treat Haskell string literals as JavaScript Strings. Add this in all modules and import Fay.Text (from the `fay-text` package). This is *not* a breaking change, without these extensions in a module `String` will be used, as before. All modules can still interoperate normally even if only some of them use this feature.
 
+* The type signature of `Fay.FFI.ffi` (in fay) and `FFI.ffi` (in fay-base) has been generalized to `IsString s => s -> a` to support `RebindableSyntax`.
+
 Bugfixes:
 * The empty list and unit is now serialized to `null` when using Automatic (it used to throw an error).
 
 Minor:
 * Restrict upper bound on `language-ecmascript` to `< 1.0`
+* fay-base's Prelude now exports `ifThenElse` as a default for `RebindableSyntax`
 
 #### 0.16.0.3 (2013-08-23)
 
