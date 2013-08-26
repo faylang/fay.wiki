@@ -1,5 +1,15 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
+## 0.17.0.0 (Unreleased)
+
+* With the `RebindableSyntax` and `OverloadedStrings` extensions Fay will treat Haskell string literals as JavaScript Strings. Add this in all modules and import Fay.Text (from the `fay-text` package). This is *not* a breaking change, without these extensions in a module `String` will be used, as before. All modules can still interoperate normally even if only some of them use this feature.
+
+Bugfixes:
+* The empty list and unit is now serialized to `null` when using Automatic (it used to throw an error).
+
+Minor:
+* Restrict upper bound on `language-ecmascript` to `< 1.0`
+
 #### 0.16.0.3 (2013-08-23)
 
 * Support for tuple constructors (`(,,) 1,2,3`)
