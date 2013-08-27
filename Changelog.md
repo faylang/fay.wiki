@@ -1,17 +1,24 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
-## 0.17.0.0 (Unreleased)
+## 0.17.0.0 (2013-08-27)
 
-* With the `RebindableSyntax` and `OverloadedStrings` extensions Fay will treat Haskell string literals as JavaScript Strings. Add this in all modules and import Fay.Text (from the `fay-text` package). This is *not* a breaking change, without these extensions in a module `String` will be used, as before. All modules can still interoperate normally even if only some of them use this feature.
+* With the `RebindableSyntax` and `OverloadedStrings` extensions Fay will treat Haskell string literals as JavaScript Strings. Add this in all modules and import Fay.Text (from the `fay-text` package). This is *not* a breaking change, without these extensions in a module `String` will be used, as before. All modules can still interoperate normally even if only some of them use this feature. Note that you may have to define `fromInteger` when using this with Num literals.
 
 * The type signature of `Fay.FFI.ffi` (in fay) and `FFI.ffi` (in fay-base) has been generalized to `IsString s => s -> a` to support `RebindableSyntax`.
+
+* Much faster compile time (of the compiler itself) by having the executables depend on the library.
 
 Bugfixes:
 * The empty list and unit is now serialized to `null` when using Automatic (it used to throw an error).
 
 Minor:
 * Restrict upper bound on `language-ecmascript` to `< 1.0`
-* fay-base's Prelude now exports `ifThenElse` as a default for `RebindableSyntax`
+
+
+Other packages:
+* fay-base 0.17.0.0 Prelude now exports `ifThenElse` as a default for `RebindableSyntax`
+* fay-text 0.1.0.0 has been released
+* fay-jquery 0.4.0.0 has been updated to use fay-text, which fixes bugs in the ajax FFI calls.
 
 #### 0.16.0.3 (2013-08-23)
 
