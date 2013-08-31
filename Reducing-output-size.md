@@ -248,3 +248,40 @@ The final output of our demo is:
     nction(){for(var c=d(a)+"",e=null,b=c.length-1;0<=b;b--)e=new h(c[b],e);return e
     });return new b(function(){for(var a=c,b="",a=d(a);a instanceof h;)b+=a.d,a=d(a.
     e);console&&console.log&&console.log(b);return new k})});this.c=d};i.c(i.b);
+
+# Dissection
+
+We can dissect it further if we want. This is addition and subtraction. Note the
+`d` is thunk forcing. With strictness analysis this wouldn't be
+necessary.
+    
+    c=new b(function(){return d(j)+d(e)})}return c})}
+    function g(a,c){return new b(function(){return d(a)-d(c)})}
+    
+This is the thunk forcer loop:
+    
+    function d(a,c){for(;a instanceof b;)a=a.f(c);return a}
+    
+And this is the actual thunk forcer:
+
+    b.prototype.f=function(a){return a?this.value():this.a?this.value:(this.value=
+    this.value(),this.a=!0,this.value)};
+
+This makes a thunk:
+
+    function b(a){this.a=!1;this.value=a}
+
+The rest is code for serialization to/from JS strings (for `print =
+putStrLn .show`), and `i.c(i.b);` is “force the main thunk”. Finally,
+the first line is:
+
+    function f(a){return new b(function(){var c;if(0===d(a))c=0
+    ;else if(1===d(a))c=1;else{var j=f(g(a,1)),e=f(g(a,2))
+    
+which is the `fib` function. As you can see, it uses the lazy addition
+and lazy subtraction functions and it itself is lazy. If Fay did some
+strictness analysis to realise that none of the number operations in
+here are non-strict, then the code wouuuld look like a native
+JavaScript implementation, using native `-` and `+` operations,
+Closure would determine that the `(+)` and `-` are no longer needed,
+and this code would be shorter still.
