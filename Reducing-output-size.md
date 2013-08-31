@@ -235,19 +235,18 @@ Again, this can be considered a micro-optimization.
 
 # Final output:
 
-The final output of our demo is:
+The whole program is here, you can `cat | node` and paste it or in your browser console:
 
-    $ cat demo.js.closure
     var i=new function(){function f(a){return new b(function(){var c;if(0===d(a))c=0
-    ;else if(1===d(a))c=1;else{var j=f(g(a,1)),e=f(g(a,2));c=new b(function(){return
-     d(j)+d(e)})}return c})}function d(a,c){for(;a instanceof b;)a=a.f(c);return a}f
-    unction b(a){this.a=!1;this.value=a}function k(){this.value=void 0}function h(a,
+    ;else if(1===d(a))c=1;else{var j=f(g(a,1)),e=f(g(a,2));c=new b(function(){
+    return d(j)+d(e)})}return c})}function d(a,c){for(;a instanceof b;)a=a.f(c);return a}
+    function b(a){this.a=!1;this.value=a}function k(){this.value=void 0}function h(a,
     c){this.d=a;this.e=c}function g(a,c){return new b(function(){return d(a)-d(c)})}
-    b.prototype.f=function(a){return a?this.value():this.a?this.value:(this.value=th
-    is.value(),this.a=!0,this.value)};this.b=new b(function(){var a=f(10),c=new b(fu
-    nction(){for(var c=d(a)+"",e=null,b=c.length-1;0<=b;b--)e=new h(c[b],e);return e
+    b.prototype.f=function(a){return a?this.value():this.a?this.value:(this.value=
+    this.value(),this.a=!0,this.value)};this.b=new b(function(){var a=f(10),c=new b(
+    function(){for(var c=d(a)+"",e=null,b=c.length-1;0<=b;b--)e=new h(c[b],e);return e
     });return new b(function(){for(var a=c,b="",a=d(a);a instanceof h;)b+=a.d,a=d(a.
-    e);console&&console.log&&console.log(b);return new k})});this.c=d};i.c(i.b);
+    e);console.log(b);return new k})});this.c=d};i.c(i.b);
 
 # Dissection
 
