@@ -12,7 +12,7 @@ I spent most of the time converting Fay from the regular haskell-src-exts AST in
 
 [Roman Cheplyaka](https://twitter.com/shebang) has done wonderful work in getting parts of the haskell-suite ready. haskell-names makes it very simple to perform name resolution on an AST, and the result is that AST annotated with name information (where the identifier is defined, what type of identifier it is, etc).
 
-I performed the migration to haskell-names this weekend. There are a few issues which means my branch has a few regressions. But the home grown name resolution code we had is very ugly and buggy and it's nice that this has been abstracted for us. I'm sure some of the related bugs automatically resolved now.
+I performed the migration to haskell-names this weekend. There are a few issues which means my branch has a few regressions. But the home grown name resolution code we had is very ugly and buggy and it's nice that this has been abstracted for us. I'm sure some of the related bugs were automatically resolved now.
 
 Regressions:
 
