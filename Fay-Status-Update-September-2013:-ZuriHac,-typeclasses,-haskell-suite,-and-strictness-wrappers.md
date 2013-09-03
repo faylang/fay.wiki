@@ -96,4 +96,6 @@ This is something that no other to-Javascript-compilers I know of do (or even fo
 * [Haskell Exchange 2013, 9th October, London](http://skillsmatter.com/event/scala/haskell-exchange)
 * [Significant Bit, 2013, 21st October, Norrköping](https://www.facebook.com/photo.php?fbid=570299499693852&set=a.502796766444126.1073741828.501050549952081&type=1) (will be in Swedish)
 
+Thanks for reading! For comments please head over to the thread on r/haskell (link coming soon)
+
  
