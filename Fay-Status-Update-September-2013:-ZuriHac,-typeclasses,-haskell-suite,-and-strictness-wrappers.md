@@ -17,7 +17,7 @@ I performed the migration to haskell-names this weekend. There are a few issues 
 Regressions:
 
 * RecordWildCards and NamedFieldPuns are not supported [haskell-suite/haskell-names#36](https://github.com/haskell-suite/haskell-names/issues/36)
-* Recursive positions are resolved as local [haskell-suite/haskell-names#35](https://github.com/haskell-suite/haskell-names/issues/35). `ones = 1 : ones` resolves ones as a local binding, but it is top level.
+* Recursive positions are resolved as local [haskell-suite/haskell-names#35](https://github.com/haskell-suite/haskell-names/issues/35). `ones = 1 : ones` resolves ones as a local binding, but it is top level. **Edit: This has been fixed in haskell-names already!**
 * RebindableSyntax not available. The annotated resolution in haskell-names means we cannot simply ask "Where is `>>=` bound?" if the operator isn't in the AST. But haskell-names also has open name resolution which means we can modify the AST and haskell-names will propagate name changes throughout the AST for us.
 
 Big thanks to Roman for helping out with the migration!
