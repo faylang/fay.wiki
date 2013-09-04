@@ -1,4 +1,4 @@
-OdHac is now over (awesome event!). We had some people helping out and I'm very happy with the results. All the code is available on the [annotate branch](https://github.com/faylang/fay/compare/master...annotate), and will be merged into master soon.
+ZuriHac is now over (awesome event!). We had some people helping out and I'm very happy with the results. All the code is available on the [annotate branch](https://github.com/faylang/fay/compare/master...annotate), and will be merged into master soon.
 
 Lets jump into the news!
 
