@@ -1,5 +1,31 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
+## 0.18.0.0 (Upcoming)
+
+New features:
+* Support for qualified imports
+* `Automatic` transcoding now works for functions. See [Calling Fay From JavaScript]
+* `--strict modulename[, ..]` generates strict and transcoding wrappers for the exports for a module. See [Calling Fay From JavaScript]
+* `--typecheck-only` just runs the GHC type checker with the appropriate Fay flags.
+* `--runtime-path FILEPATH` allows you to supply a custom runtime. Probably only useful for debugging.
+
+Bug fixes:
+* Don't crash when trying to get the fayToJsFun of an object without constructor.name
+* Fixed bug that accidentally flattened list arguments in jsToFay
+
+Regressions (these may be fixed before release, if any of these are important for you let us know!):
+* Fay.Compiler.Debug has been removed (for now)
+* The interactive compilation mode has been removed (for now)
+* Removed support for RebindableSyntax (except for the Fay.Text case), need to use the open name resolution from `haskell-names` or desugar the AST before compilation. Note that RebindableSyntax was implicitly always enabled before.
+* Names in `RecordWildCards` and `NamedFieldPuns` are no longer correctly resolved, waiting for (haskell-names#36)[https://github.com/haskell-suite/haskell-names/issues/36]
+
+Internal changes:
+* Migrated to haskell-src-ext's annotated AST.
+* Name resolution is now done using haskell-names, Fay's name resolution code is now pure and a lot simpler.
+
+Possible additions:
+* Qualify record names in the `instance` field in serialization (this would increase the JSON size slightly, but would let Fay disambiguate two data types with the same name)
+
 ## 0.17.0.0 (2013-08-27)
 
 * With the `RebindableSyntax` and `OverloadedStrings` extensions Fay will treat Haskell string literals as JavaScript Strings. Add this in all modules and import Fay.Text (from the `fay-text` package). This is *not* a breaking change, without these extensions in a module `String` will be used, as before. All modules can still interoperate normally even if only some of them use this feature. Note that you may have to define `fromInteger` when using this with Num literals.
