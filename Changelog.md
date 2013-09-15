@@ -17,7 +17,7 @@ Regressions (these may be fixed before release, if any of these are important fo
 * Fay.Compiler.Debug has been removed (for now)
 * The interactive compilation mode has been removed (for now)
 * Removed support for RebindableSyntax (except for the Fay.Text case), need to use the open name resolution from `haskell-names` or desugar the AST before compilation. Note that RebindableSyntax was implicitly always enabled before.
-* Names in `RecordWildCards` and `NamedFieldPuns` are no longer correctly resolved, waiting for (haskell-names#36)[https://github.com/haskell-suite/haskell-names/issues/36]
+* Names in `RecordWildCards` and `NamedFieldPuns` are no longer correctly resolved, waiting for [haskell-names#36](https://github.com/haskell-suite/haskell-names/issues/36)
 
 Internal changes:
 * Migrated to haskell-src-ext's annotated AST.
