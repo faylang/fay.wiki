@@ -42,10 +42,14 @@ Fay is a small programming language which has the following properties:
 * [Fun with Fay - A Ring Oscillator](http://www.skybluetrades.net/blog/posts/2012/11/13/fay-ring-oscillator/index.html)
 * [CodeWorld and the Future](http://cdsmith.wordpress.com/2012/11/18/codeworld-and-the-future/)
 * [A Fay IDE written in Fay](http://ide.fay-lang.org/)
-* happstack-fay: [hackage](http://hackage.haskell.org/package/happstack-fay)
-* snaplet-fay: [github](https://github.com/faylang/snaplet-fay), [hackage](http://hackage.haskell.org/package/snaplet-fay)
-* yesod-fay: [github](https://github.com/snoyberg/yesod-fay), [hackage](http://hackage.haskell.org/package/yesod-fay)
-* fay-jquery: [github](http://github.com/faylang/fay-jquery), [hackage](https://github.com/faylang/fay-jquery)
+
+## Fay Packages
+
+* happstack-fay: Fay integration for Happstack [hackage](http://hackage.haskell.org/package/happstack-fay)
+* snaplet-fay: Fay integration for Snap [github](https://github.com/faylang/snaplet-fay), [hackage](http://hackage.haskell.org/package/snaplet-fay)
+* yesod-fay: Fay integration for Yesod [github](https://github.com/snoyberg/yesod-fay), [hackage](http://hackage.haskell.org/package/yesod-fay)
+* fay-jquery: JQuery bindings [github](http://github.com/faylang/fay-jquery), [hackage](https://github.com/faylang/fay-jquery)
+* fay-text: Data.Text interface represented by JavaScript strings [github](http://github.com/faylang/fay-text), [hackage](https://github.com/faylang/fay-text)
 
 ## The JavaScript Problem
 
