@@ -33,7 +33,7 @@ Fay is a small programming language which has the following properties:
 * [[Outputs minifier-aware code for small compressed size|Reducing output size]]
 * [[Has a trivial foreign function interface to JavaScript|Foreign function interface]]
 * [[Supports cabal installation of Fay packages|Package management with Cabal]]
-* Can automatically transcode values to/from JSON using the FFI, and also lets you do this on the server side
+* Can automatically transcode values to/from JSON using the FFI, also on the server side
 * [[Lets you call Fay code from JavaScript|Calling Fay from JavaScript]]
 
 ## Fay in the Wild
