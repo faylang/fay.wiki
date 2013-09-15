@@ -1,4 +1,4 @@
-Fay 0.18 (not yet released!) introduces the possibility to automatically generate wrappers for modules that can be used to call Fay from JavaScript. This was possible to do manually before, but it was very verbose and error-prone.
+Fay 0.18 (not yet on hackage, but feel free to try out the master branch!) introduces the possibility to automatically generate wrappers for modules that can be used to call Fay from JavaScript. This was possible to do manually before, but it was very verbose and error-prone.
 
 Here's an example, a Vector library that we want to write in Fay but use from JavaScript, this is available in the repository under examples/FayFromJs.hs
 ```
