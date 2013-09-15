@@ -29,10 +29,12 @@ Fay is a small programming language which has the following properties:
 * Lazy
 * Pure by default
 * Compiles to JavaScript
-* Has fundamental data types (Double, String, etc.) based upon what JS can support
-* Outputs minifier-aware code for small compressed size
-* Has a trivial foreign function interface to JavaScript
-* Supports cabal installation of Fay packages.
+* Has fundamental data types (Double, String, etc.) based upon what JS can support, and compound data types (ADTs)
+* [[Outputs minifier-aware code for small compressed size|Reducing output size]]
+* [[Has a trivial foreign function interface to JavaScript|Foreign function interface]]
+* [[Supports cabal installation of Fay packages|Package management with Cabal]]
+* Can automatically transcode values to/from JSON using the FFI, and also lets you do this on the server side
+* [[Lets you call Fay code from JavaScript|Calling Fay from JavaScript]]
 
 ## Fay in the Wild
 * [Calcudoku Solver/Tutorial](http://www.nadineloveshenry.com/haskell/calcudoku/fayCalcudokuTutorial.html)
