@@ -9,6 +9,7 @@ A proper subset of Haskell that compiles to JavaScript.
 * [[Package management with Cabal]]
 * [[Changelog]]
 * [[Fay Status Update September 2013: ZuriHac, typeclasses, haskell suite, and strictness wrappers]]
+* [[Calling Fay from JavaScript]]
 
 [![Build Status](https://secure.travis-ci.org/faylang/fay.png?branch=master)](http://travis-ci.org/faylang/fay)
 
