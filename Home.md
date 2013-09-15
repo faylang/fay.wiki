@@ -1,3 +1,5 @@
+[![Build Status](https://secure.travis-ci.org/faylang/fay.png?branch=master)](http://travis-ci.org/faylang/fay)
+
 A proper subset of Haskell that compiles to JavaScript.
 
 * [[Installing and running]]
@@ -10,8 +12,6 @@ A proper subset of Haskell that compiles to JavaScript.
 * [[Changelog]]
 * [[Fay Status Update September 2013: ZuriHac, typeclasses, haskell suite, and strictness wrappers]]
 * [[Calling Fay from JavaScript]]
-
-[![Build Status](https://secure.travis-ci.org/faylang/fay.png?branch=master)](http://travis-ci.org/faylang/fay)
 
 ## Contact and contributions
 
