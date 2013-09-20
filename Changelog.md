@@ -16,7 +16,6 @@ Bug fixes:
 Regressions (these may be fixed before release, if any of these are important for you let us know!):
 * Fay.Compiler.Debug has been removed (for now)
 * The interactive compilation mode has been removed (for now)
-* Names in `RecordWildCards` are no longer correctly resolved, waiting for [haskell-names#36](https://github.com/haskell-suite/haskell-names/issues/36)
 
 Internal changes:
 * Migrated to haskell-src-ext's annotated AST.
