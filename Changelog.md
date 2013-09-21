@@ -11,9 +11,10 @@ New features:
 
 Bug fixes:
 * Don't crash when trying to get the fayToJsFun of an object without constructor.name
-* Fixed bug that accidentally flattened list arguments in jsToFay
+* Fixed bug that accidentally flattened list arguments in `jsToFay`
+* Fix construction with RecordWildCards not taking already listed fields into account
 
-Regressions (these may be fixed before release, if any of these are important for you let us know!):
+Regressions:
 * Fay.Compiler.Debug has been removed (for now)
 * The interactive compilation mode has been removed (for now)
 
