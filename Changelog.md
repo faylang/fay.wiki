@@ -22,6 +22,23 @@ Internal changes:
 * Migrated to haskell-src-ext's annotated AST.
 * Name resolution is now done using haskell-names, Fay's name resolution code is now pure and a lot simpler.
 
+### fay-jquery 0.4.0.1
+
+* Fixed bug in definition of `clone`
+* Use `fromIntegral` from `fay-base`
+
+### fay-text 0.2.0.0
+
+* Added a (large) subset of functions from `Data.Text`. These use the FFI so they should be pretty fast.
+* Added `Eq` instance for `Text`.
+* The `Text` type has been moved to `Fay.Text.Type` (re-exported by `Fay.Text`) in case you only want the type.
+
+### fay-base 0.18.0.0
+
+* Fixed implementation of `>>` and `>>=` (this bug didn't affect normal usage)
+* Add `fail`
+* Generalize type signatures for `fromIntegral` and `fromInteger`
+
 ## 0.17.0.0 (2013-08-27)
 
 * With the `RebindableSyntax` and `OverloadedStrings` extensions Fay will treat Haskell string literals as JavaScript Strings. Add this in all modules and import Fay.Text (from the `fay-text` package). This is *not* a breaking change, without these extensions in a module `String` will be used, as before. All modules can still interoperate normally even if only some of them use this feature. Note that you may have to define `fromInteger` when using this with Num literals.
