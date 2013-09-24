@@ -5,7 +5,7 @@ See full history at: <https://github.com/faylang/fay/commits>
 New features:
 * Support for qualified imports
 * `Automatic` transcoding now works for functions. See [[Calling Fay From JavaScript]]
-* `--strict modulename[, ..]` generates strict and transcoding wrappers for the exports for a module. See [[Calling Fay From JavaScript]]
+* `--strict modulename[, ..]` generates strict and transcoding wrappers for a module's exports. See [[Calling Fay From JavaScript]]
 * `--typecheck-only` just runs the GHC type checker with the appropriate Fay flags.
 * `--runtime-path FILEPATH` allows you to supply a custom runtime. Probably only useful for debugging.
 
