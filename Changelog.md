@@ -1,6 +1,6 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
-## 0.18.0.0 (Upcoming)
+## 0.18.0.0 (2013-09-24)
 
 New features:
 * Support for qualified imports
