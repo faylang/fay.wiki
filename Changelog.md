@@ -14,7 +14,7 @@ Bug fixes:
 * Fixed bug that accidentally flattened list arguments in `jsToFay`
 * Fix construction with RecordWildCards not taking already listed fields into account
 
-Regressions:
+Breaking Changes:
 * Fay.Compiler.Debug has been removed (for now)
 * The interactive compilation mode has been removed (for now)
 
