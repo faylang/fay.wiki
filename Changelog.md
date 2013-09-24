@@ -25,7 +25,7 @@ Internal changes:
 ### fay-jquery 0.4.0.1
 
 * Fixed bug in definition of `clone`
-* Use `fromIntegral` from `fay-base`
+* Don't define `fromIntegral`.
 
 ### fay-text 0.2.0.0
 
