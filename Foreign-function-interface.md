@@ -5,6 +5,8 @@ Here's an example of a FFI declaration:
 
 `%1,%2,..` corresponds to the arguments you specify in the type.
 
+`%*` splats all arguments, it will produce `%1,%2,..` which can be useful for a declaration `ffi "(function (a,b) { return Math.round(a,b); })(%*)"`
+
 Be careful when declaring FFI types because Fay can not verify that
 they are correct.
 
