@@ -3,7 +3,7 @@ See full history at: <https://github.com/faylang/fay/commits>
 ## 0.18.0.0 (2013-09-24)
 
 New features:
-* Support for qualified imports
+* Support for qualified imports. Note: You still can't have multiple constructors with the same name in the FFI since the `instance` field in the serialization is still unqualified.
 * `Automatic` transcoding now works for functions. See [[Calling Fay From JavaScript]]
 * `--strict modulename[, ..]` generates strict and transcoding wrappers for a module's exports. See [[Calling Fay From JavaScript]]
 * `--typecheck-only` just runs the GHC type checker with the appropriate Fay flags.
