@@ -1,3 +1,5 @@
+***This is not completely up to date***
+
 This page explains what Fay outputs when you compile with it, and how
 you can configure it. I use a demo project with commandline examples
 throughout, so that you can reproduce the same inspection steps with
