@@ -1,5 +1,14 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
+## Next release
+
+Bug fixes:
+* Pass NoImplicitPrelude (and other enabled extensions) to haskell-names to resolve ambiguities when Prelude isn't imported.
+
+Minor:
+* Bump haskell-names to 0.3.1 to allow compilation with Cabal 1.14
+* Ignore more declarations (useful when code sharing with GHC)
+
 ## 0.18.0.0 (2013-09-24)
 
 New features:
