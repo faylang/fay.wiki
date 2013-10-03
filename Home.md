@@ -58,7 +58,8 @@ Fay is a small programming language which has the following properties:
 * snaplet-fay: Fay integration for Snap [github](https://github.com/faylang/snaplet-fay), [hackage](http://hackage.haskell.org/package/snaplet-fay)
 * yesod-fay: Fay integration for Yesod [github](https://github.com/snoyberg/yesod-fay), [hackage](http://hackage.haskell.org/package/yesod-fay)
 * fay-jquery: JQuery bindings [github](http://github.com/faylang/fay-jquery), [hackage](https://github.com/faylang/fay-jquery)
-* fay-text: Data.Text interface represented by JavaScript strings [github](http://github.com/faylang/fay-text), [hackage](https://github.com/faylang/fay-text)
+* fay-text: Data.Text interface represented by JavaScript strings [github](http://github.com/faylang/fay-text), [hackage](http://hackage.haskell.org/package/fay-text)
+* fay-uri: FFI wrapper for [jsUri](https://github.com/derek-watson/jsUri) [github](http://github.com/faylang/fay-uri) [hackage](http://hackage.haskell.org/package/fay-uri)
 
 ## The JavaScript Problem
 
