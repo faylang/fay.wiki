@@ -3,15 +3,18 @@
 A proper subset of Haskell that compiles to JavaScript.
 
 * [[Installing and running]]
-* [[Foreign Function Interface]]
 * [[Contributing to Fay]]
 * [[Generated code]]
 * [[Reducing output size]]
-* [[Why Fay does not currently support type-classes]]
+
 * [[Package management with Cabal]]
 * [[Changelog]]
-* [[Fay Status Update September 2013: ZuriHac, typeclasses, haskell suite, and strictness wrappers]]
+
 * [[Calling Fay from JavaScript]]
+* [[Foreign Function Interface]]
+
+* [[Why Fay does not currently support type-classes]]
+* [[Fay Status Update September 2013: ZuriHac, typeclasses, haskell suite, and strictness wrappers]]
 
 ## Contact and contributions
 
