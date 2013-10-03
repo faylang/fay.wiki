@@ -15,7 +15,6 @@ A proper subset of Haskell that compiles to JavaScript.
 * [[Foreign Function Interface]]
 * FFI Example: [fay-uri](https://github.com/faylang/fay-uri/blob/master/src/Uri.hs)
 * [[What is not supported?]]
-* [[Important Compiler Flags]]
 
 ### Other things
 * [[Why Fay does not currently support type-classes]]
