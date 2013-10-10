@@ -2,11 +2,8 @@
 
 A proper subset of Haskell that compiles to JavaScript.
 
-### Misc
 * [[Installing and running]]
 * [[Contributing to Fay]]
-* [[Generated code]]
-* [[Reducing output size]]
 * [[Package management with Cabal]]
 * [[Changelog]]
 
@@ -16,9 +13,11 @@ A proper subset of Haskell that compiles to JavaScript.
 * FFI Example: [fay-uri](https://github.com/faylang/fay-uri/blob/master/src/Uri.hs)
 * [[What is not supported?]]
 
-### Other things
+### Misc
 * [[Why Fay does not currently support type-classes]]
 * [[Fay Status Update September 2013: ZuriHac, typeclasses, haskell suite, and strictness wrappers]]
+* [[Generated code]]
+* [[Reducing output size]]
 
 ## Contact and contributions
 
