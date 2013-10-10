@@ -10,7 +10,8 @@ A proper subset of Haskell that compiles to JavaScript.
 ### Details on features
 * [[Calling Fay from JavaScript]]
 * [[Foreign Function Interface]]
-* FFI Example: [fay-uri](https://github.com/faylang/fay-uri/blob/master/src/Uri.hs)
+  * Minimal FFI Example: [alert](https://github.com/faylang/fay/blob/master/examples/alert.hs)
+  * FFI Example: [fay-uri](https://github.com/faylang/fay-uri/blob/master/src/Uri.hs)
 * [[What is not supported?]]
 
 ### Misc
