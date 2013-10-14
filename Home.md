@@ -13,6 +13,7 @@ A proper subset of Haskell that compiles to JavaScript.
   * Minimal FFI Example: [alert](https://github.com/faylang/fay/blob/master/examples/alert.hs)
   * FFI Example: [fay-uri](https://github.com/faylang/fay-uri/blob/master/src/Uri.hs)
 * [[What is not supported?]]
+* [[Using fay-text/OverloadedStrings]]
 
 ### Misc
 * [[Why Fay does not currently support type-classes]]
