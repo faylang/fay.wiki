@@ -2,6 +2,8 @@ See full history at: <https://github.com/faylang/fay/commits>
 
 ## 0.18.0.1 (2013-10-16)
 
+* Source maps for top level definitions, use `--sourcemap`
+
 Bug fixes:
 * Regression: Equality checks for (G)ADTs (`deriving Eq`)
 * Fix `--strict` for top level ADT values (such as `module M where g = R`)
