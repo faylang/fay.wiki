@@ -1,11 +1,15 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
-## Next release
+## 0.18.0.1 (2013-10-16)
 
 Bug fixes:
+* Regression: Equality checks for (G)ADTs (`deriving Eq`)
+* Fix `--strict` for top level ADT values (such as `module M where g = R`)
+* Regression: Serialization in the presence of compression/renaming
 * Pass NoImplicitPrelude (and other enabled extensions) to haskell-names to resolve ambiguities when Prelude isn't imported.
 
 Minor:
+* Bump optparse-applicative to 0.6.*
 * Bump haskell-names to 0.3.1 to allow compilation with Cabal 1.14
 * Ignore more declarations (useful when code sharing with GHC)
 
