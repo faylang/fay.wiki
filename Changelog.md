@@ -1,5 +1,10 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
+## 0.18.0.2 (2013-10-16)
+
+Bug fixes:
+* Regression: Work around a bug in optparse-applicative 0.6 that prevents `--strict` from being used. 
+
 ## 0.18.0.1 (2013-10-16)
 
 * Source maps for top level definitions, use `--sourcemap`
