@@ -37,6 +37,9 @@ For Google Closure's advanced optimizations you need to use string access to pro
     jQuery :: String -> Fay JQuery
     jQuery = ffi "window['jQuery']"
 
+## The Fay monad
+
+`Fay`, like `IO` in Haskell, should be used for anything that may include a side effect. `ffi "%1 + %2"` is obviously pure. `ffi "console.log(%1)"` is not. `getWindow = ffi "window"` is a bit more subtle. The window object is always the same, but its properties mutate. The safe bet is to stick with Fay when uncertain and `fay-dom` defines it as `getWindow :: Fay Global`.
 
 ### Records
 
