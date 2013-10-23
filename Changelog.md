@@ -1,5 +1,11 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
+## 0.18.0.3 (2013-10-23)
+
+Minor:
+* Allow `optparse-applicative == 0.7.*`
+* Fix `examples/Cont.hs`
+
 ## 0.18.0.2 (2013-10-16)
 
 Bug fixes:
