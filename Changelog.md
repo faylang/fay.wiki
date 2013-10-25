@@ -1,23 +1,23 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
-## 0.18.0.4 (2013-10-25)
+#### 0.18.0.4 (2013-10-25)
 
 Bugfixes:
 * Allow `//` as an operator name (added flag to `hse-cpp`)
 * Don't transcode function values when using an EmptyDataDecl
 
-## 0.18.0.3 (2013-10-23)
+#### 0.18.0.3 (2013-10-23)
 
 Minor:
 * Allow `optparse-applicative == 0.7.*`
 * Fix `examples/Cont.hs`
 
-## 0.18.0.2 (2013-10-16)
+#### 0.18.0.2 (2013-10-16)
 
 Bug fixes:
 * Regression: Work around a bug in optparse-applicative 0.6 that prevents `--strict` from being used. 
 
-## 0.18.0.1 (2013-10-16)
+#### 0.18.0.1 (2013-10-16)
 
 * Source maps for top level definitions, use `--sourcemap`
 
