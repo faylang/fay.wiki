@@ -1,5 +1,11 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
+## 0.18.0.4 (2013-10-25)
+
+Bugfixes:
+* Allow `//` as an operator name (added flag to `hse-cpp`)
+* Don't transcode function values when using an EmptyDataDecl
+
 ## 0.18.0.3 (2013-10-23)
 
 Minor:
