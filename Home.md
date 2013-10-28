@@ -2,6 +2,22 @@
 
 A proper subset of Haskell that compiles to JavaScript.
 
+Fay has the following properties:
+
+* A proper syntactic and semantic subset of Haskell
+* Statically typed
+* Lazy
+* Pure by default
+* Compiles to JavaScript
+* Has fundamental data types (Double, String, etc.) based upon what JS can support, and compound data types (ADTs and GADTs)
+* [[Outputs minifier-aware code for small compressed size|Reducing output size]]
+* [[Has a trivial foreign function interface to JavaScript|Foreign function interface]]
+* [[Supports cabal installation of Fay packages|Package management with Cabal]]
+* Can automatically transcode values to/from JSON using the FFI
+* Provides an API to transcode on the server side as well
+* [[Lets you call Fay code from JavaScript|Calling Fay from JavaScript]]
+
+
 ## Quick Start
 
 Install Fay from hackage
@@ -72,22 +88,6 @@ open Hello.html
 * IRC: #fay @ irc.freenode.net
 * Twitter: [@FayHaskell](http://www.twitter.com/FayHaskell)
 * [The Fay tag on StackOverflow](http://stackoverflow.com/questions/tagged/fay)
-
-## Introduction
-
-Fay is a small programming language which has the following properties:
-
-* A proper syntactic and semantic subset of Haskell
-* Statically typed
-* Lazy
-* Pure by default
-* Compiles to JavaScript
-* Has fundamental data types (Double, String, etc.) based upon what JS can support, and compound data types (ADTs)
-* [[Outputs minifier-aware code for small compressed size|Reducing output size]]
-* [[Has a trivial foreign function interface to JavaScript|Foreign function interface]]
-* [[Supports cabal installation of Fay packages|Package management with Cabal]]
-* Can automatically transcode values to/from JSON using the FFI, also on the server side
-* [[Lets you call Fay code from JavaScript|Calling Fay from JavaScript]]
 
 ## Fay in the Wild
 * [Calcudoku Solver/Tutorial](http://www.nadineloveshenry.com/haskell/calcudoku/fayCalcudokuTutorial.html)
