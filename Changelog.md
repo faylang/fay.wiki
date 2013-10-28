@@ -1,5 +1,13 @@
 See full history at: <https://github.com/faylang/fay/commits>
 
+#### 0.18.0.5 (2013-10-28)
+
+Bugfixes:
+* Disallow unsupported patterns in where/let declarations instead of <<loop>>ing on them
+
+Minor:
+* Put upper bounds on all dependencies
+
 #### 0.18.0.4 (2013-10-25)
 
 Bugfixes:
