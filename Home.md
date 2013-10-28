@@ -4,7 +4,7 @@ A proper subset of Haskell that compiles to JavaScript.
 
 ## Quick Start
 
-Install Fay from hackage:
+Install Fay from hackage
 ```bash
 cabal install fay fay-base
 ```
