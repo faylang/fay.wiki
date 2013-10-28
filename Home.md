@@ -39,7 +39,7 @@ Compile it
 fay Hello.hs --html-wrapper
 ```
 
-`--html-wrapper` generates `Hello.html` that includes the generated JavaScript.
+`--html-wrapper` generates `Hello.html` that includes the compiled JavaScript.
 ```bash
 open Hello.html
 ```
