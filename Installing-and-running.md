@@ -13,8 +13,7 @@ To run tests from within this directory (you need nodejs installed):
 
     $ fay-tests
 
-Try it out (make sure you have fay-base package installed, or you'll
-get an error about missing fay-base):
+Try it out (make sure you have fay-base installed, or you'll get an error):
 
     $ fay examples/console.hs
     $ node examples/console.js
