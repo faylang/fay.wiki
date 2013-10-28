@@ -2,6 +2,51 @@
 
 A proper subset of Haskell that compiles to JavaScript.
 
+## Quick Start
+
+Install Fay from hackage:
+```bash
+cabal install fay fay-base
+```
+
+Write awesome software
+```haskell
+module Hello where
+
+import           FFI
+import           Prelude
+
+alert :: String -> Fay ()
+alert = ffi "alert(%1)"
+
+setBodyHtml :: String -> Fay ()
+setBodyHtml = ffi "document.getElementsByTagName('body')[0].innerHTML = %1"
+
+addWindowEvent :: String -> Fay () -> Fay ()
+addWindowEvent = ffi "window.addEventListener(%1, %2)"
+
+main :: Fay ()
+main = do
+  putStrLn "Hello Console!"
+  alert "Hello Alert!"
+  addWindowEvent "load" $ do
+    putStrLn "The document has loaded"
+    setBodyHtml "Hello HTML!"   
+```
+
+Compile it
+```bash
+fay Hello.hs --html-wrapper
+```
+
+`--html-wrapper` generates `Hello.html` that includes the generated JavaScript.
+```bash
+open Hello.html
+```
+
+
+## More information
+
 * [[Installing and running]]
 * [[Contributing to Fay]]
 * [[Package management with Cabal]]
