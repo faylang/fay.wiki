@@ -13,8 +13,8 @@ Write awesome software
 ```haskell
 module Hello where
 
-import           FFI
-import           Prelude
+import FFI
+import Prelude
 
 alert :: String -> Fay ()
 alert = ffi "alert(%1)"
