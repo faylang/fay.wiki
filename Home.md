@@ -16,7 +16,7 @@ Fay has the following properties:
 * Can automatically transcode values to/from JSON using the FFI
 * Provides an API to transcode on the server side as well
 * [[Lets you call Fay code from JavaScript|Calling Fay from JavaScript]]
-* Has the `Fay` monad for side effects (think of it like IO)
+* Has the `Fay` monad for side effects (think of it like `IO`)
 
 ## Quick Start
 
