@@ -1,1 +1,8 @@
-The changelog has been moved to [the git repository](https://github.com/faylang/fay/blob/master/CHANGELOG.md)
+Changelogs have been split up into each package repository. The latest versions will still be noted here.
+
+* [fay](https://github.com/faylang/fay/blob/master/CHANGELOG.md)
+* [fay-base](https://github.com/faylang/fay-base/blob/master/CHANGELOG.md)
+* [fay-jquery](https://github.com/faylang/fay-jquery/blob/master/CHANGELOG.md)
+* [fay-text](https://github.com/faylang/fay-text/blob/master/CHANGELOG.md)
+* [snaplet-fay](https://github.com/faylang/snaplet-fay/blob/master/CHANGELOG.md)
+
