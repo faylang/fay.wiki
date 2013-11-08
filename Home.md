@@ -96,7 +96,7 @@ open Hello.html
 * Happstack Blog: [Happstack, Fay, & Acid-State: Shared Datatypes are Awesome](http://www.happstack.com/page/view-page-slug/15/happstack-fay-acid-state-shared-datatypes-are-awesome)
 * [Fun with Fay - A Ring Oscillator](http://www.skybluetrades.net/blog/posts/2012/11/13/fay-ring-oscillator/index.html)
 * [CodeWorld and the Future](http://cdsmith.wordpress.com/2012/11/18/codeworld-and-the-future/)
-* [A Fay IDE written in Fay](http://ide.fay-lang.org/)
+* [A Fay IDE written in Fay](http://www.github.com/faylang/fay-server) (needs an update for recent fay versions)
 
 ## Fay Packages
 
