@@ -18,7 +18,7 @@ Delegates to other modules to perform the actual compilation. The starting point
 The parser uses [haskell-src-exts](http://hackage.haskell.org/package/haskell-src-exts) which takes a file path, does lexing and parsing and returns a haskell AST annotated with source locations for every node.
 
 ### Desugaring
-Simplifies the haskell-src-exts AST by removing some redundant nodes (e.g. transform `(,)` into `\x y -> (x,y)`, it throws errors for unsupported syntax (such as `mdo`).
+Simplifies the haskell-src-exts AST by removing some redundant nodes (e.g. transform `(,)` into `\x y -> (x,y)`), it throws errors for unsupported syntax (such as `mdo`).
 
 ### Name resolution
 [haskell-names](http://hackage.haskell.org/package/haskell-names) further annotates the HSE AST with name information so you can look up where names are defined (`head` -> `Prelude.head`). Name resolution is done after desugaring for RebindableSyntax support.
