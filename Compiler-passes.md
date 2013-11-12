@@ -34,6 +34,10 @@ The Haskell AST is transformed into a custom JavaScript AST. Intertwined in this
 
 Does some tail call optimizations and general flattening of the output. This is enabled with the `-O` flag. Note that some parts of the output becomes more readable when this occurs, and that file size will probably increase. We also do some optimizations so that compression will be easier.
 
+### FFI data
+
+Some transcoding information is needed for each abstract data type. These are generated from data available in `CompileState` and is then used by the FFI for converting between the Fay representation of data and JSON.
+
 ### Printing
 
 Prints the JS AST to JavaScript.
