@@ -21,7 +21,7 @@ The parser uses [haskell-src-exts](http://hackage.haskell.org/package/haskell-sr
 Simplifies the haskell-src-exts AST by removing some redundant nodes (e.g. transform `(,)` into `\x y -> (x,y)`, it throws errors for unsupported syntax (such as `mdo`).
 
 ### Name resolution
-[haskell-names](http://hackage.haskell.org/package/haskell-names) further annotates the HSE AST with name information so you can look up where names are defined (`head` -> `Prelude.head`).
+[haskell-names](http://hackage.haskell.org/package/haskell-names) further annotates the HSE AST with name information so you can look up where names are defined (`head` -> `Prelude.head`). Name resolution is done after desugaring for RebindableSyntax support.
 
 ### Preprocessing
 ADTs, newtypes and type signatures are collected into the global compilation state so they are available when compiling each module.
