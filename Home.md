@@ -81,6 +81,7 @@ open Hello.html
 * [[Fay Status Update September 2013: ZuriHac, typeclasses, haskell suite, and strictness wrappers]]
 * [[Generated code]]
 * [[Reducing output size]]
+* [[Compiler passes]]
 
 ## Contact and contributions
 
