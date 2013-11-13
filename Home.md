@@ -82,6 +82,7 @@ open Hello.html
 * [[Generated code]]
 * [[Reducing output size]]
 * [[Compiler passes]]
+* [[Package Versioning Policy]]
 
 ## Contact and contributions
 
