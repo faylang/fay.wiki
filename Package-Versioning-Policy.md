@@ -4,7 +4,7 @@ We strive to keep the [Haskell PVP](http://www.haskell.org/haskellwiki/Package_v
 * Command line flags to the compiler are changed, to avoid breaking make files
 * Certain parts of the generated output is modified
 
-The most subtle of these is the generated output. It can be useful to use some internal functions from JS or through the FFI. For example: Prelude contains
+The most subtle of these is the generated output. It can be useful to use some internal functions from JS or through the FFI. Prelude for example contains
 
 ```haskell
 print :: Automatic a -> Fay ()
