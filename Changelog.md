@@ -1,6 +1,6 @@
 Changelogs have been split up into each package repository. The latest versions will still be noted here.
 
-* [fay](https://github.com/faylang/fay/blob/master/CHANGELOG.md) 0.18.1 (2013-11-07)
+* [fay](https://github.com/faylang/fay/blob/master/CHANGELOG.md) 0.18.1.1 (2013-11-22)
 * [fay-base](https://github.com/faylang/fay-base/blob/master/CHANGELOG.md) 0.18.0.0 (2013-09-24)
 * [fay-jquery](https://github.com/faylang/fay-jquery/blob/master/CHANGELOG.md) 0.5 (2013-11-07)
 * [fay-text](https://github.com/faylang/fay-text/blob/master/CHANGELOG.md) 0.3 (2013-11-07)
