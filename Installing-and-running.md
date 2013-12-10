@@ -19,9 +19,10 @@ Try it out (make sure you have fay-base installed, or you'll get an error):
     $ node examples/console.js
     55
 
-Cabal-dev also works:
+Cabal-dev and cabal sandboxes also work
 
     $ cabal-dev install
+    $ cabal-sandbox init; cabal install
 
 Given that cabal-dev is installed in a specific dir, you'll wanna
 install fay-base in the same dir:
@@ -30,18 +31,18 @@ install fay-base in the same dir:
 
 Then run the normal stuff:
 
-    $ cabal-dev/bin/fay-tests
-    $ cabal-dev/bin/fay-docs
+    $ .cabal-sandbox/bin/fay-tests
 
     $ cabal-dev/bin/fay --no-ghc examples/console.hs
     $ node examples/console.js
     55
 
-If you only installed with cabal-dev then you will probably get a 'no
-package fay' error from GHC, so you can tell it where to get the
+If you only installed in a cabal sandbox or with cabal-dev then you will probably get a `ghc-pkg: cannot find package fay-base` error from GHC, so you can tell it where to get the
 package from with an environment variable:
 
     HASKELL_PACKAGE_SANDBOX=cabal-dev/packages-7.4.1.conf cabal-dev/bin/fay examples/alert.hs
+
+This also lets the compiler find other packages supplied with the `--package` flag.
 
 ## fay-base
 
