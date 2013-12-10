@@ -64,6 +64,7 @@ open Hello.html
 ## More information
 
 * [[Installing and running]]
+* [[Troubleshooting]]
 * [[Contributing to Fay]]
 * [[Package management with Cabal]]
 * [[Changelog]]
