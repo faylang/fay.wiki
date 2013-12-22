@@ -153,4 +153,4 @@ All of these languages are very interesting and promising approaches. What Fay o
 Additionally, because all Fay code is Haskell code, certain modules can be shared between the ‘native’ Haskell and ‘web’ Haskell, most interestingly the types module of your project. This enables two things:
 
 The enforced (by GHC) coherence of client-side and server-side data types.
-The transparent serializing and deserializing of data types between these two entities (i.e. over AJAX).
+The transparent serializing and deserializing of data types between these two entities (e.g. over AJAX).
