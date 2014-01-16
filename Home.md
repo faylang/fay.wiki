@@ -83,6 +83,7 @@ open Hello.html
 * [[Reducing output size]]
 * [[Compiler passes]]
 * [[Package Versioning Policy]]
+* [[Wish list]] (project suggestions)
 
 ## Contact and contributions
 
