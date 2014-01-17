@@ -31,3 +31,19 @@ Package imports are ignored. These are used internally by fay-base.
 
 No plans to support this, but let us know if you have a use case for it!
 
+## Type aliases in the FFI
+
+```haskell
+type String' = String
+f :: String' -> Fay ()
+f = ffi "console.log(%1)"
+```
+The type alias isn't resolved here so this will generate the same code as `f :: a -> Fay ()` would. Probably not what you expect.
+
+There is nothing blocking this, it just needs to be implemented.
+
+## Fixities
+
+haskell-src-exts doesn't support custom fixity declarations. To do this it would have to preparse a file to get the fixities, and then re parse the rest with these applied. Fay passes base fixities to haskell-src-exts so any operator with a declared fixity in GHC `base` will parse correctly.
+
+Fixity declarations are just ignored at the moment. We should give a warning for this, it shouldn't be hard.
