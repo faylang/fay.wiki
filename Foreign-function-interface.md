@@ -58,14 +58,62 @@ You can serialize to and from records automatically like this:
     getRec :: Fay Rec
     getRec = ffi "{ instance : 'Rec', a : 1, b : 'str' }" -- Gives you Rec { a = 1, b = "str" }
 
+### Serialization Format
+
+Fay types are represented as JSON, all constructors are converted to objects with the constructor fields as properties.
+
+***Additionally, an `instance` property is required for ADTS to let Fay to deserialize JSON into a Fay value properly***.
+
+#### Atomic values
+Atomit values have the same representation in Fay as they do in JS, they serialize to top level values which are not valid JSON strictly speaking:
+```haskell
+1 :: Int <-> 1
+1 :: Integer <-> 1
+3.14 :: Double <-> 3.14
+() :: () <-> null
+"abc" :: String <-> "abc"
+"abc" :: Text <-> "abc"
+```
+
+Note that you cannot use Automatic when serializing `[Char]` (`String`) since Fay cannot distinguish between a list and a string in the generic case.
+```
+"abc" :: Automatic a <-> ["a","b","c"]
+```
+
+#### Lists
+Are represented as JS arrays
+```haskell
+["apple","banana"] :: [String] <-> ["apple","banana"]
+```
+
+#### Tuples
+Are also represented as JS arrays
+```
+("x",3.14,27) :: (String,Double,Int) <-> ["x",3.14,27]
+```
+
+#### Records
+```haskell
+data Person = Person { name :: String, age :: Int }
+Person "Adam" 100 :: Person <-> { "instance": "Person", "name": "Adam", "age" : 100 }
+```
+
+#### ADTs
+```haskell
+data Money = Dollar Int | Euro Int
+Dollar 100 :: Money <-> { "instance" : "Dollar", "slot" : 100 }
+Euro   200 :: Money <-> { "instance" : "Euro"  , "slot" : 200 }
+```
+
 ### Serialization
 
 Here are the rules for serialization. All serialization is based on
 the type you specify at the ffi declaration, e.g.:
 
+```haskell
     foo :: Int -> String
     foo = ffi "JSON.stringify(%1)"
-
+```
 
 The rules are simple:
 
