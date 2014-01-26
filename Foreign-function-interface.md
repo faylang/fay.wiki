@@ -60,12 +60,13 @@ You can serialize to and from records automatically like this:
 
 ### Serialization Format
 
-Fay types are represented as JSON, all constructors are converted to objects with the constructor fields as properties.
+Fay types are represented as (mostly) JSON, with the exception that we allow atomic values on the top level.
+Fay functions remain functions when serialized, but conversions are added so they can be called from JS, and vice versa.
 
 ***Additionally, an `instance` property is required for ADTS to let Fay to deserialize JSON into a Fay value properly***.
 
 #### Atomic values
-Atomit values have the same representation in Fay as they do in JS, they serialize to top level values which are not valid JSON strictly speaking:
+Atomic values have the same representation in Fay as they do in JS, they serialize to top level values which are not valid JSON strictly speaking:
 ```haskell
 1 :: Int <-> 1
 1 :: Integer <-> 1
@@ -92,13 +93,14 @@ Are also represented as JS arrays
 ("x",3.14,27) :: (String,Double,Int) <-> ["x",3.14,27]
 ```
 
-#### Records
+#### ADTs
+
+All constructors are converted to objects with the constructor's fields as properties. An instance field is added so Fay can deserialize the values using the correct constructor.
+
 ```haskell
 data Person = Person { name :: String, age :: Int }
 Person "Adam" 100 :: Person <-> { "instance": "Person", "name": "Adam", "age" : 100 }
-```
 
-#### ADTs
 ```haskell
 data Money = Dollar Int | Euro Int
 Dollar 100 :: Money <-> { "instance" : "Dollar", "slot" : 100 }
