@@ -97,13 +97,17 @@ Are also represented as JS arrays
 
 All constructors are converted to objects with the constructor's fields as properties. An instance field is added so Fay can deserialize the values using the correct constructor.
 
+
+
 ```haskell
 data Person = Person { name :: String, age :: Int }
 Person "Adam" 100 :: Person <-> { "instance": "Person", "name": "Adam", "age" : 100 }
-
-data Money = Dollar Int | Euro Int
-Dollar 100 :: Money <-> { "instance" : "Dollar", "slot" : 100 }
-Euro   200 :: Money <-> { "instance" : "Euro"  , "slot" : 200 }
+```
+Properties for constructors without field names will be serialized with the properties `"slot1"`..`"slotN"`.
+```haskell
+data Money = Dollar Int Int | Euro String Int
+Dollar 100 :: Money <-> { "instance" : "Dollar", "slot1" : 100 }
+Euro "Dutch" 200 :: Money <-> { "instance" : "Euro", "slot1" : "Dutch", "slot2" : 200 }
 ```
 
 ### Serialization
