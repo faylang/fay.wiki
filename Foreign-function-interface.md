@@ -101,7 +101,6 @@ All constructors are converted to objects with the constructor's fields as prope
 data Person = Person { name :: String, age :: Int }
 Person "Adam" 100 :: Person <-> { "instance": "Person", "name": "Adam", "age" : 100 }
 
-```haskell
 data Money = Dollar Int | Euro Int
 Dollar 100 :: Money <-> { "instance" : "Dollar", "slot" : 100 }
 Euro   200 :: Money <-> { "instance" : "Euro"  , "slot" : 200 }
