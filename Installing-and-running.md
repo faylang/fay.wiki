@@ -37,6 +37,8 @@ Then run the normal stuff:
     $ node examples/console.js
     55
 
+## Sandboxes
+
 If you only installed in a cabal sandbox or with cabal-dev then you will probably get a `ghc-pkg: cannot find package fay-base` error from GHC, so you can tell it where to get the
 package from with an environment variable:
 
