@@ -22,18 +22,21 @@ Try it out (make sure you have fay-base installed, or you'll get an error):
 Cabal-dev and cabal sandboxes also work
 
     $ cabal-dev install
+    -- or
     $ cabal-sandbox init; cabal install
 
-Given that cabal-dev is installed in a specific dir, you'll wanna
-install fay-base in the same dir:
+Given that sandboxes are installed in a separate location, you'll wanna
+install fay-base in the same way:
 
     $ cabal-dev install fay-base
+    -- or
+    $ cabal install fay-base
 
 Then run the normal stuff:
 
-    $ .cabal-sandbox/bin/fay-tests
+    $ HASKELL_PACKAGE_SANDBOX=.cabal-sandbox/X.conf.d .cabal-sandbox/bin/fay-tests
 
-    $ cabal-dev/bin/fay --no-ghc examples/console.hs
+    $ cabal-dev/bin/fay --package-conf=.cabal-dev/X.conf.d examples/console.hs
     $ node examples/console.js
     55
 
