@@ -40,7 +40,12 @@ Then run the normal stuff:
 If you only installed in a cabal sandbox or with cabal-dev then you will probably get a `ghc-pkg: cannot find package fay-base` error from GHC, so you can tell it where to get the
 package from with an environment variable:
 
-    HASKELL_PACKAGE_SANDBOX=cabal-dev/packages-7.4.1.conf cabal-dev/bin/fay examples/alert.hs
+    HASKELL_PACKAGE_SANDBOX=cabal-dev/packages-7.4.1.conf ./.cabal-sandbox/bin/fay examples/alert.hs
+
+or by using a flag:
+
+    ./.cabal-sandbox/bin/fay --package-conf=.cabal-sandbox/x86_64-osx-ghc-7.6.3-packages.conf.d examples/alert.hs
+
 
 This also lets the compiler find other packages supplied with the `--package` flag.
 
