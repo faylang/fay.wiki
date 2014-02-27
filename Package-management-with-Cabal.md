@@ -12,7 +12,7 @@ If you haven't installed the package, or you have a non-standard cabal setup you
 ```
 fay --include ~/.cabal/share/fay-jquery-0.3.0.0/src
 ```
-or if you didn't cabal install
+or if you didn't `cabal install` the package:
 ```
 fay --include ~/repos/fay-jquery/src
 ```
