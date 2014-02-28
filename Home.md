@@ -62,7 +62,7 @@ open Hello.html
 
 ## More information
 
-* [[Installing and running]]
+* [[Installing and running]] (including sandbox instructions)
 * [[Troubleshooting]]
 * [[Contributing to Fay]]
 * [[Package management with Cabal]]
