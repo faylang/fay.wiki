@@ -37,16 +37,19 @@ alert = ffi "alert(%1)"
 setBodyHtml :: String -> Fay ()
 setBodyHtml = ffi "document.body.innerHTML = %1"
 
-addWindowEvent :: String -> Fay () -> Fay ()
+addWindowEvent :: String -> (Event -> Fay ()) -> Fay ()
 addWindowEvent = ffi "window.addEventListener(%1, %2)"
+
+greet :: Event -> Fay()
+greet event = do
+    putStrLn "The document has loaded"
+    setBodyHtml "Hello HTML!"
 
 main :: Fay ()
 main = do
   putStrLn "Hello Console!"
   alert "Hello Alert!"
-  addWindowEvent "load" $ do
-    putStrLn "The document has loaded"
-    setBodyHtml "Hello HTML!"   
+  addWindowEvent "load" greet   
 ```
 
 Compile it
