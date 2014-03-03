@@ -42,8 +42,8 @@ addWindowEvent = ffi "window.addEventListener(%1, %2)"
 
 greet :: Event -> Fay()
 greet event = do
-    putStrLn "The document has loaded"
-    setBodyHtml "Hello HTML!"
+  putStrLn "The document has loaded"
+  setBodyHtml "Hello HTML!"
 
 main :: Fay ()
 main = do
