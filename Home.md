@@ -27,9 +27,12 @@ cabal install fay fay-base
 
 Write awesome software
 ```haskell
+{-# LANGUAGE EmptyDataDecls #-}
 module Hello where
 
 import FFI
+
+data Event
 
 alert :: String -> Fay ()
 alert = ffi "alert(%1)"
@@ -49,7 +52,7 @@ main :: Fay ()
 main = do
   putStrLn "Hello Console!"
   alert "Hello Alert!"
-  addWindowEvent "load" greet   
+  addWindowEvent "load" greet
 ```
 
 Compile it
