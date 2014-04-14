@@ -116,6 +116,7 @@ open Hello.html
 * fay-text: Data.Text interface represented by JavaScript strings [github](http://github.com/faylang/fay-text), [hackage](http://hackage.haskell.org/package/fay-text)
 * fay-uri: FFI wrapper for [jsUri](https://github.com/derek-watson/jsUri), [github](http://github.com/faylang/fay-uri), [hackage](http://hackage.haskell.org/package/fay-uri)
 * circle-packing: Given a number of circles with their radii, this package tries to arrange them tightly, without overlap and forming a large circle. Works with Fay, GHC, and Haste [fay demo](http://darcs.nomeata.de/circle-packing/fay/fay-demo.html), [hackage](http://hackage.haskell.org/package/circle-packing)
+* fay-ref: Like IORef but for Fay [github](https://github.com/A1kmm/fay-ref), [hackage](http://hackage.haskell.org/package/fay-ref)
 
 
 ## The JavaScript Problem
