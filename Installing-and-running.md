@@ -54,6 +54,8 @@ or by using a flag:
 
 This also lets the compiler find other packages supplied with the `--package` flag.
 
+You must have `fay`, `fay-base`, and other Fay packages installed in the same location in order to use `--package`, Fay can only find packages in the same package database as it was installed.
+
 ## fay-base
 
 [fay-base](http://www.github.com/faylang/fay-base) contains Fay's standard library and is needed in order to
