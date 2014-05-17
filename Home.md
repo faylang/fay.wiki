@@ -100,7 +100,6 @@ open Hello.html
 
 ## Fay in the Wild
 * [Calcudoku Solver/Tutorial](http://www.nadineloveshenry.com/haskell/calcudoku/fayCalcudokuTutorial.html)
-* Cinder: A nice [SVG/DOM manipulation library](http://crooney.github.io/cinder/index.html)
 * Yesod Blog: [Yesod, AngularJS and Fay](http://www.yesodweb.com/blog/2012/10/yesod-fay-js)
 * Happstack Blog: [Happstack, Fay, & Acid-State: Shared Datatypes are Awesome](http://www.happstack.com/page/view-page-slug/15/happstack-fay-acid-state-shared-datatypes-are-awesome)
 * [Fun with Fay - A Ring Oscillator](http://www.skybluetrades.net/blog/posts/2012/11/13/fay-ring-oscillator/index.html)
@@ -117,7 +116,7 @@ open Hello.html
 * fay-uri: FFI wrapper for [jsUri](https://github.com/derek-watson/jsUri), [github](http://github.com/faylang/fay-uri), [hackage](http://hackage.haskell.org/package/fay-uri)
 * circle-packing: Given a number of circles with their radii, this package tries to arrange them tightly, without overlap and forming a large circle. Works with Fay, GHC, and Haste [fay demo](http://darcs.nomeata.de/circle-packing/fay/fay-demo.html), [hackage](http://hackage.haskell.org/package/circle-packing)
 * fay-ref: Like IORef but for Fay [github](https://github.com/A1kmm/fay-ref), [hackage](http://hackage.haskell.org/package/fay-ref)
-* cinder: Markup (HTML and SVG) and DOM manipulation DSL [github](https://github.com/crooney/cinder)
+* cinder: Markup (HTML and SVG) and DOM manipulation DSL [website](http://crooney.github.io/cinder/index.html), [github](https://github.com/crooney/cinder)
 
 
 ## The JavaScript Problem
