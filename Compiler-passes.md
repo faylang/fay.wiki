@@ -1,3 +1,5 @@
+**TODO: The ordering still applies, but as of fay 0.20 some modules have moved around.**
+
 Fay compiles code through a number of different passes, let's go through them!
 
 This can be seen as a sequence of operations. In reality it isn't quite that simple, but unless you are modifying the pipeline itself it shouldn't matter.
