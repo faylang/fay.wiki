@@ -106,6 +106,7 @@ open Hello.html
 * [CodeWorld and the Future](http://cdsmith.wordpress.com/2012/11/18/codeworld-and-the-future/)
 * [A Fay IDE written in Fay](http://www.github.com/faylang/fay-server) (needs an update for recent fay versions)
 * Fay (JavaScript/Haskell) on Code Deconstructed [Part 1](https://www.youtube.com/watch?v=hS52OdD6mdo) [Part 2](https://www.youtube.com/watch?v=PnMxT3cjYt8). In depth videos on the compiler's internals
+* [24 Days of Hackage: fay](http://ocharles.org.uk/blog/posts/2013-12-23-24-days-of-hackage-fay.html): Nice introductory tutorial by ocharles
 
 ## Fay Packages
 
