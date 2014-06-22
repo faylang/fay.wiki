@@ -5,12 +5,15 @@ file to reduce it to the smallest we can.
 
 The file:
 
-    import Prelude
-    main = print (fib 10) where
-      fib :: Int -> Int
-      fib 0 = 0
-      fib 1 = 1
-      fib n = fib (n - 1) + fib (n - 2)
+```haskell
+import Prelude
+
+main = print (fib 10) where
+  fib :: Int -> Int
+  fib 0 = 0
+  fib 1 = 1
+  fib n = fib (n - 1) + fib (n - 2)
+```
 
 The file is very simple, and optimizing it in reality probably
 wouldn't be worth our time, but you can apply the same techniques in
@@ -94,26 +97,32 @@ The gzipped version is still 1.3K, so we saved nothing on gzip.
 
 The `print` function is defined like this:
 
-    print :: Automatic a -> Fay ()
-    print = ffi "(function(x) { if (console && console.log) console.log(x) })(%1)"
+```haskell
+print :: Automatic a -> Fay ()
+print = ffi "(function(x) { if (console && console.log) console.log(x) })(%1)"
+```
 
 The automatic serializer code in the runtime is large. But if we're
 not using polymorphic values with our FFI functions, we can avoid this
 all together:
 
-    showInt :: Int -> String
-    showInt = ffi "%1+''"
+```haskell
+showInt :: Int -> String
+showInt = ffi "%1+''"
+```
 
 Before we make that change in the file, let's check the size of the
 file when we import FFI (which brings with it some data types):
 
-    import FFI
-    import Prelude
-    main = print (fib 10) where
-      fib :: Int -> Int
-      fib 0 = 0
-      fib 1 = 1
-      fib n = fib (n - 1) + fib (n - 2)
+```haskell
+import FFI
+import Prelude
+main = print (fib 10) where
+  fib :: Int -> Int
+  fib 0 = 0
+  fib 1 = 1
+  fib n = fib (n - 1) + fib (n - 2)
+```
 
 And we see that it increases our base size to 4.2K.
 
@@ -145,15 +154,17 @@ But we're stil using the `Automatic` feature because of `print`:
 
 So let's replace print with our `showInt`:
 
-    import FFI
-    import Prelude
-    main = putStrLn (showInt (fib 10)) where
-      fib :: Int -> Int
-      fib 0 = 0
-      fib 1 = 1
-      fib n = fib (n - 1) + fib (n - 2)
-    showInt :: Int -> String
-    showInt = ffi "%1+''"
+```haskell
+import FFI
+import Prelude
+main = putStrLn (showInt (fib 10)) where
+  fib :: Int -> Int
+  fib 0 = 0
+  fib 1 = 1
+  fib n = fib (n - 1) + fib (n - 2)
+showInt :: Int -> String
+showInt = ffi "%1+''"
+```
 
 And we're okay:
 
