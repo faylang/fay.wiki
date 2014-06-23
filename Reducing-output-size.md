@@ -227,16 +227,18 @@ count.
 Bringing local definitions to the top-level can help Closure to inline
 away code.
 
-    module Main (main) where
-    import FFI
-    import Prelude
-    main = putStrLn (showInt (fib 10))
-    fib :: Int -> Int
-    fib 0 = 0
-    fib 1 = 1
-    fib n = fib (n - 1) + fib (n - 2)
-    showInt :: Int -> String
-    showInt = ffi "%1+''"
+```haskell
+module Main (main) where
+import FFI
+import Prelude
+main = putStrLn (showInt (fib 10))
+fib :: Int -> Int
+fib 0 = 0
+fib 1 = 1
+fib n = fib (n - 1) + fib (n - 2)
+showInt :: Int -> String
+showInt = ffi "%1+''"
+```
 
 Yielding:
 
