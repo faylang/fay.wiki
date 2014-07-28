@@ -25,7 +25,7 @@ Usually you want to access some JavaScript global it's a good idea to
 always use global access so that a local fay binding won't interfere:
 
     alert :: String -> Fay ()
-    alert :: ffi "window.alert(%1)"
+    alert = ffi "window.alert(%1)"
 
 If you want to access `window` (browser) or `global` (nodejs) you can do:
 
