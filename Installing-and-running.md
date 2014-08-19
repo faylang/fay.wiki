@@ -56,6 +56,8 @@ This also lets the compiler find other packages supplied with the `--package` fl
 
 You must have `fay`, `fay-base`, and other Fay packages installed in the same location in order to use `--package`, Fay can only find packages in the same package database as it was installed.
 
+When using the API you can either set `configPackageConf` manually or use the environment variable and get the config with `defaultConfigWithSandbox`.
+
 ## fay-base
 
 [fay-base](http://www.github.com/faylang/fay-base) contains Fay's standard library and is needed in order to
