@@ -106,7 +106,7 @@ Person "Adam" 100 :: Person <-> { "instance": "Person", "name": "Adam", "age" : 
 ```
 Properties for constructors without field names will be serialized with the properties `"slot1"`..`"slotN"`.
 ```haskell
-data Money = Dollar Int Int | Euro String Int
+data Money = Dollar Int | Euro String Int
 Dollar 100 :: Money <-> { "instance" : "Dollar", "slot1" : 100 }
 Euro "Dutch" 200 :: Money <-> { "instance" : "Euro", "slot1" : "Dutch", "slot2" : 200 }
 ```
