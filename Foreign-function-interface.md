@@ -64,7 +64,7 @@ You can serialize to and from records automatically like this:
 Fay types are represented as (mostly) JSON, with the exception that we allow atomic values on the top level.
 Fay functions remain functions when serialized, but conversions are added so they can be called from JS, and vice versa.
 
-***Additionally, an `instance` property is required for ADTS to let Fay to deserialize JSON into a Fay value properly***.
+***Additionally, an `instance` property is required for ADTs, to let Fay to deserialize JSON into a Fay value properly***.
 
 #### Atomic values
 Atomic values have the same representation in Fay as they do in JS, they serialize to top level values which are not valid JSON strictly speaking:
