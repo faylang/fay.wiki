@@ -18,6 +18,7 @@ A FFI function often has side effects, use the `Fay` monad to represent this:
 You can only use point free style in FFI functions, `foo x = ffi "..." x` is **not allowed**. [#253](https://github.com/faylang/fay/issues/253)
 
 You can also use the FFI on the expression level:
+
     add3 :: Int -> Int -> Int -> Int
     add3 x y z = x + (ffi "%1 + %2" :: Int -> Int -> Int)
 
