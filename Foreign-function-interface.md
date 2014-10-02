@@ -137,7 +137,7 @@ There are two utility types for interfacing with JS APIs:
 * `Defined a`: `Undefined` will be serialized to `undefined`, and will be ommitted
    from serialized objects e.g. `Foo Undefined` → `{"instance":"Foo"}`.
 
-`Maybe a` has different semantics so we couldn't it for these cases. If you want to decode `null` to the type `Maybe (Maybe a)` there is no way to tell whether the correct value is `Nothing` or `Just Nothing` so we chose to not do special serialization for `Maybe`. When interfacing with JavaScript this does not matter since its lack of representation for `Just Nothing` was the problem!
+`Maybe a` has different semantics so we couldn't use it for these cases. If you want to decode `null` to the type `Maybe (Maybe a)` there is no way to tell whether the correct value is `Nothing` or `Just Nothing` so we chose to not do special serialization for `Maybe`. When interfacing with JavaScript, this does not matter since its lack of representation for `Just Nothing` was the problem!
 
 ### Fay<->Server communication
 
