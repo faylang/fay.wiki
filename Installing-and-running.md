@@ -2,12 +2,11 @@ To install:
 
     $ cabal install fay fay-base
 
-Or download and unpack:
+Or clone with git:
 
-    $ cabal unpack fay
+    $ cabal get -s fay
     $ cd fay
-    $ cabal unpack fay-base
-    $ cabal install . fay-base-*/
+    $ cabal install . fay-base/
 
 To run tests from within this directory (you need nodejs installed):
 
