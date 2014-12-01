@@ -3,7 +3,7 @@ Fay 0.18 introduced the possibility to automatically generate wrappers for modul
 This is still experimental, but it has been proven to work for our use cases.
 
 Here's an example, a Vector library that we want to write in Fay but use from JavaScript, this is available in the repository under examples/FayFromJs.hs
-```
+```haskell
 module FayFromJs where
 
 import           Prelude
@@ -23,7 +23,7 @@ add (Vector a b) (Vector c d) = Vector (a+c) (b+d)
 
 Compile this with `fay examples/FayFromJs.hs --strict FayFromJs`. For each export in `FayFromJs` This will generate a wrapped version, such as `Strict.FayFromJs.add`. Here's how we could use this from JavaScript:
 
-```
+```javascript
 function print(label, v)
 {
   var div = document.createElement("div");
