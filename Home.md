@@ -23,7 +23,7 @@ Fay has the following properties:
 Install Fay from hackage
 ```bash
 cabal install cpphs 
-# make sure cpphs in in your PATH
+# make sure cpphs is in your PATH
 cabal install fay fay-base
 ```
 
