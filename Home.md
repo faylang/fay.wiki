@@ -45,7 +45,7 @@ setBodyHtml = ffi "document.body.innerHTML = %1"
 addWindowEvent :: String -> (Event -> Fay ()) -> Fay ()
 addWindowEvent = ffi "window.addEventListener(%1, %2)"
 
-greet :: Event -> Fay()
+greet :: Event -> Fay ()
 greet event = do
   putStrLn "The document has loaded"
   setBodyHtml "Hello HTML!"
